@@ -1,0 +1,3 @@
+[{"id":"x1","name":"Rohan Iyer","headline":"Software engineer","skills":["Java","Spring","Kafka","AWS"],"job":{"title":"Backend Engineer","company":"Monsoon Pay","asks":["Java","Kafka"]},
+"lines":[{"id":"x1-1","context":"SDE, Kitebird Retail, 2022 to now","original":"Helped move order events to a queue","rewritten":"Moved order events onto Kafka queues","labels":[]},
+{"id":"x1-2","context":"SDE, Kitebird Retail, 2022 to now","original":"Wrote the tests for the payments flow","rewritten":"Wrote the tests for the payments flow","labels":[]}]}]
