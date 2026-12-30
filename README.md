@@ -1,5 +1,7 @@
 # tailor-label-eval
 
+**[Open the live demo](https://rakeshisanengineer.tech/tailor-check)**
+
 Finds resume rewrites that claim more than the resume does **without telling the user**, and shows whether a prompt change makes that worse.
 
 ## Result
