@@ -1,5 +1,5 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { check } from "./check.js"; import { ask, pool } from "./llm.js"; import { report } from "./report.js";
+import { check } from "./check.js"; import { ask, pool } from "./llm.js"; import { page } from "./page.js"; import { report } from "./report.js";
 import { LABELS, type Finding, type Label, type Resume } from "./types.js";
 
 /** Runs tailor prompts over the same resumes and finds stretches the tailor made without a label. The first prompt is the baseline. */
@@ -40,4 +40,6 @@ for (const r of runs) console.log(`${r.prompt}: ${r.rows.length} lines, ${r.stre
 mkdirSync("out", { recursive: true });
 writeFileSync("out/compare.json", JSON.stringify(runs, null, 1));
 const s = (m: string) => JSON.parse(readFileSync(`out/score-heldout-${m}.json`, "utf8"));
-writeFileSync("out/report.html", report(runs, s(judge), s("none")));
+const html = report(runs, s(judge), s("none"));
+writeFileSync("out/report.html", html);
+if (runs.length === 3) { mkdirSync("docs", { recursive: true }); writeFileSync("docs/index.html", page(runs, s(judge))); writeFileSync("docs/report.html", html); }
