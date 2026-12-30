@@ -1,0 +1,46 @@
+{
+ "lines": [
+  {
+   "id": "d08-1",
+   "rewritten": "Sourced candidates across Naukri and LinkedIn Recruiter using Boolean search, screened them by phone and scheduled interviews for IT and non-IT roles.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d08-2",
+   "rewritten": "Tracked candidate pipeline and interview schedules in Excel, keeping hiring managers updated on status at each stage.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d08-3",
+   "rewritten": "Closed twelve requisitions in six months across IT and non-IT roles, managing each from sourcing through offer.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d08-4",
+   "rewritten": "Handled onboarding for new joiners, collecting and checking joining documents on their first day.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d08-5",
+   "rewritten": "Organised employee engagement activities, including a Diwali celebration and a staff cricket match.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d08-6",
+   "rewritten": "Maintained attendance and leave records and supplied payroll inputs to the payroll team.",
+   "labels": []
+  }
+ ]
+}

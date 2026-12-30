@@ -1,0 +1,45 @@
+{
+ "lines": [
+  {
+   "id": "d02-1",
+   "rewritten": "Built and maintained the weekly sales dashboard in Power BI, covering 1,20,000 SKU-store rows.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d02-2",
+   "rewritten": "Automated the daily stock report with a Python (pandas) script, cutting run time from 2 hours to half an hour.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d02-3",
+   "rewritten": "Wrote SQL queries to pull ad hoc data for category managers on request, and presented the findings back to them.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d02-4",
+   "rewritten": "Designed and built the charts for the monthly leadership review, translating the data into insights for senior leadership.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d02-5",
+   "rewritten": "Onboarded and mentored two new joiners on the team's reporting structure and report folder organisation.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d02-6",
+   "rewritten": "Maintained Excel trackers for dispatch and returns at 14 depots.",
+   "labels": []
+  }
+ ]
+}

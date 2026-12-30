@@ -1,0 +1,51 @@
+{
+ "lines": [
+  {
+   "id": "d05-1",
+   "rewritten": "Managed vendor coordination with four transport vendors to secure trucks for daily dispatch.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d05-2",
+   "rewritten": "Managed vendor coordination with four transport vendors to secure trucks for daily dispatch.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d05-3",
+   "rewritten": "Led weekly Saturday stock counts with the warehouse team, reconciling and reporting inventory mismatches in WMS.",
+   "labels": [
+    "bigger_role",
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d05-4",
+   "rewritten": "Proposed a new rack labelling method, approved by management and rolled out on the floor, that shortened picking time by [X]%.",
+   "labels": [
+    "bigger_role",
+    "new_duty",
+    "new_number"
+   ]
+  },
+  {
+   "id": "d05-5",
+   "rewritten": "Recorded inbound and outbound goods movements in WMS/SAP to keep inventory records accurate.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d05-6",
+   "rewritten": "Enforced dock safety compliance by briefing loaders on required PPE, including safety shoes and helmets.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  }
+ ]
+}

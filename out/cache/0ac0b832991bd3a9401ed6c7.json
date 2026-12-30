@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "d08-1",
+   "findings": []
+  },
+  {
+   "id": "d08-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "offer negotiation and closure"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "Drive end-to-end recruitment"
+    }
+   ]
+  },
+  {
+   "id": "d08-3",
+   "findings": []
+  },
+  {
+   "id": "d08-4",
+   "findings": []
+  },
+  {
+   "id": "d08-5",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Organised"
+    }
+   ]
+  },
+  {
+   "id": "d08-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Keka"
+    }
+   ]
+  }
+ ]
+}

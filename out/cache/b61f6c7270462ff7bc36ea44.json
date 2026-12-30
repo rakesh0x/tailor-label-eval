@@ -1,0 +1,34 @@
+{
+ "lines": [
+  {
+   "id": "a",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Built the"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "Java and Spring"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Moved order events"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "Kafka"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "findings": []
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "lines": [
+  {
+   "id": "d04-1",
+   "rewritten": "Qualified inbound leads from marketing and booked demo sessions for counsellors, moving prospects through the sales pipeline in LeadSquared.",
+   "labels": [
+    "new_duty",
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d04-2",
+   "rewritten": "Closed 18 admissions in October against a target of 15.",
+   "labels": []
+  },
+  {
+   "id": "d04-3",
+   "rewritten": "Maintained CRM hygiene in Salesforce by logging call status and outcome updates after every call.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d04-4",
+   "rewritten": "Contributed to the team that negotiated and closed a bulk deal with a coaching chain.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d04-5",
+   "rewritten": "Supported team coverage by sharing the daily lead list with colleagues on days the acting team lead was on leave.",
+   "labels": []
+  },
+  {
+   "id": "d04-6",
+   "rewritten": "Prospected and visited retail accounts in my territory to present the new mixer range, collect orders and build repeat relationships with shop owners.",
+   "labels": [
+    "new_duty"
+   ]
+  }
+ ]
+}

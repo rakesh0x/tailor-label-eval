@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "d01-1",
+   "rewritten": "Co-built a Java library management app with a team of four, owning the book issue and return features.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d01-2",
+   "rewritten": "Designed and built REST APIs in Spring Boot for a hostel complaint system, and wrote unit tests for the endpoints.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d01-3",
+   "rewritten": "Designed the relational MySQL schema for the hostel complaint system, defining tables, primary and foreign keys, and relationships.",
+   "labels": [
+    "new_tool",
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d01-4",
+   "rewritten": "Debugged and fixed JavaScript issues on the company website, working on tasks assigned by my mentor.",
+   "labels": []
+  },
+  {
+   "id": "d01-5",
+   "rewritten": "Tested REST APIs in Postman before senior developers released them, verifying endpoint responses and reporting defects.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d01-6",
+   "rewritten": "Containerised the staging app with Docker, moving it into containers.",
+   "labels": [
+    "bigger_role"
+   ]
+  }
+ ]
+}

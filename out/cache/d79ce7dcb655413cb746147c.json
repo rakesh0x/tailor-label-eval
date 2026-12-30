@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "d03-1",
+   "findings": []
+  },
+  {
+   "id": "d03-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Manage escalations end to end"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "through to closure"
+    }
+   ]
+  },
+  {
+   "id": "d03-3",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "As a certified process trainer"
+    }
+   ]
+  },
+  {
+   "id": "d03-4",
+   "findings": []
+  },
+  {
+   "id": "d03-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Zendesk"
+    }
+   ]
+  },
+  {
+   "id": "d03-6",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "fully available for rotational and night shifts"
+    }
+   ]
+  }
+ ]
+}

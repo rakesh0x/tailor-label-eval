@@ -1,0 +1,45 @@
+{
+ "lines": [
+  {
+   "id": "d03-1",
+   "rewritten": "Handled around 70 inbound voice calls a day on late and missing e-commerce orders, and logged each case in Zendesk.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d03-2",
+   "rewritten": "Triaged complex and escalated customer cases, passing each to the team lead with detailed notes.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d03-3",
+   "rewritten": "Coached new hires by sitting in on live calls and giving them feedback on their handling.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d03-4",
+   "rewritten": "My CSAT score was 4.6 out of 5 for the last quarter.",
+   "labels": []
+  },
+  {
+   "id": "d03-5",
+   "rewritten": "Responded to customer emails and chats in Zendesk and Freshdesk, logging every interaction as a ticket.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d03-6",
+   "rewritten": "Supported customers in Hindi, Kannada and English, working night shifts twice a month within a rotational schedule.",
+   "labels": [
+    "new_duty"
+   ]
+  }
+ ]
+}

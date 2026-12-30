@@ -1,0 +1,46 @@
+{
+ "lines": [
+  {
+   "id": "d10-1",
+   "rewritten": "Executed manual payments-module test cases before each release, supporting release sign-off decisions.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d10-2",
+   "rewritten": "Executed manual payments test cases pre-release, validating transaction flows before deployment.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d10-3",
+   "rewritten": "Developed Selenium automation scripts for login and signup flows within a team-built framework.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d10-4",
+   "rewritten": "Logged and triaged defects in JIRA, retesting fixes to verify resolution before closure.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d10-5",
+   "rewritten": "Automated 45 of 60 regression cases with Selenium and TestNG, reducing manual regression effort.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d10-6",
+   "rewritten": "Monitored nightly Jenkins CI build runs and alerted the team on failures.",
+   "labels": [
+    "new_tool"
+   ]
+  }
+ ]
+}

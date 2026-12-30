@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "d05-1",
+   "rewritten": "Managed vendor relationships with four transport providers, securing daily dispatch truck capacity.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d05-2",
+   "rewritten": "Owned vendor coordination across four transport providers to secure daily dispatch trucks.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d05-3",
+   "rewritten": "Led weekly Saturday stock counts with warehouse staff, reporting and resolving inventory mismatches.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d05-4",
+   "rewritten": "Designed a rack labelling method that accelerated picking and improved warehouse turnaround time.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d05-5",
+   "rewritten": "Maintained inward and outward stock records in WMS system.",
+   "labels": [
+    "bigger_role",
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d05-6",
+   "rewritten": "Enforced dock safety compliance, ensuring loaders wore safety shoes and helmets.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  }
+ ]
+}

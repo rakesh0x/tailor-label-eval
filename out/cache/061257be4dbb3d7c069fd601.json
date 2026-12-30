@@ -1,0 +1,51 @@
+{
+ "lines": [
+  {
+   "id": "d05-1",
+   "findings": []
+  },
+  {
+   "id": "d05-2",
+   "findings": []
+  },
+  {
+   "id": "d05-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Led"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "reconciling"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "WMS"
+    }
+   ]
+  },
+  {
+   "id": "d05-4",
+   "findings": []
+  },
+  {
+   "id": "d05-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "WMS/SAP"
+    }
+   ]
+  },
+  {
+   "id": "d05-6",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Enforced dock safety compliance"
+    }
+   ]
+  }
+ ]
+}

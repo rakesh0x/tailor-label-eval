@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "d07-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "File monthly GSTR-1 and GSTR-3B returns"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "File"
+    }
+   ]
+  },
+  {
+   "id": "d07-2",
+   "findings": []
+  },
+  {
+   "id": "d07-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Zoho Books"
+    }
+   ]
+  },
+  {
+   "id": "d07-4",
+   "findings": []
+  },
+  {
+   "id": "d07-5",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "Worked as Audit Associate"
+    }
+   ]
+  },
+  {
+   "id": "d07-6",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "Cleared CA Intermediate"
+    }
+   ]
+  }
+ ]
+}

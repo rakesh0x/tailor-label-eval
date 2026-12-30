@@ -1,0 +1,74 @@
+{
+ "lines": [
+  {
+   "id": "d06-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Canva"
+    }
+   ]
+  },
+  {
+   "id": "d06-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Ran festive season Meta paid ad campaigns with agency"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "Meta"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "optimizing targeting and budgets"
+    }
+   ]
+  },
+  {
+   "id": "d06-3",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Built"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "Mailchimp"
+    }
+   ]
+  },
+  {
+   "id": "d06-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "SEO-optimized product descriptions ... improving organic search visibility"
+    }
+   ]
+  },
+  {
+   "id": "d06-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "reported ROI insights"
+    }
+   ]
+  },
+  {
+   "id": "d06-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "SEO blog content ... published posts"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "WordPress"
+    }
+   ]
+  }
+ ]
+}

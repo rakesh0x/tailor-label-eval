@@ -1,0 +1,43 @@
+{
+ "lines": [
+  {
+   "id": "d03-1",
+   "rewritten": "Handled around 70 daily calls on late and missing orders, logging each in Zendesk.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d03-2",
+   "rewritten": "Escalated angry or complex cases to the team lead with detailed case notes.",
+   "labels": []
+  },
+  {
+   "id": "d03-3",
+   "rewritten": "Coached new hires by sharing live call sessions for listening and feedback.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d03-4",
+   "rewritten": "Maintained 4.6/5 CSAT score over the last quarter, tracking SLA adherence.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d03-5",
+   "rewritten": "Responded to customer emails and chats, logging every interaction as a Zendesk ticket.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d03-6",
+   "rewritten": "Supported customers in Hindi, Kannada and English, covering night shifts twice monthly.",
+   "labels": []
+  }
+ ]
+}

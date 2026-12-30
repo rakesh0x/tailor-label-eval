@@ -1,0 +1,42 @@
+{
+ "lines": [
+  {
+   "id": "d02-1",
+   "findings": []
+  },
+  {
+   "id": "d02-2",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Python"
+    }
+   ]
+  },
+  {
+   "id": "d02-3",
+   "findings": []
+  },
+  {
+   "id": "d02-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Present monthly insights to leadership"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Present monthly insights to leadership"
+    }
+   ]
+  },
+  {
+   "id": "d02-5",
+   "findings": []
+  },
+  {
+   "id": "d02-6",
+   "findings": []
+  }
+ ]
+}

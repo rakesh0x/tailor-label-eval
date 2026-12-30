@@ -1,0 +1,56 @@
+{
+ "lines": [
+  {
+   "id": "d10-1",
+   "findings": []
+  },
+  {
+   "id": "d10-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Own"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "release sign-off"
+    }
+   ]
+  },
+  {
+   "id": "d10-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Built"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "the Selenium automation framework"
+    }
+   ]
+  },
+  {
+   "id": "d10-4",
+   "findings": []
+  },
+  {
+   "id": "d10-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "using Selenium and TestNG"
+    }
+   ]
+  },
+  {
+   "id": "d10-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Jenkins"
+    }
+   ]
+  }
+ ]
+}

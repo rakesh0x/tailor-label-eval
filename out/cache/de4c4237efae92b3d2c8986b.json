@@ -1,0 +1,42 @@
+{
+ "lines": [
+  {
+   "id": "d05-1",
+   "findings": []
+  },
+  {
+   "id": "d05-2",
+   "findings": []
+  },
+  {
+   "id": "d05-3",
+   "findings": []
+  },
+  {
+   "id": "d05-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Led"
+    },
+    {
+     "label": "forbidden",
+     "evidence": "Six Sigma Green Belt"
+    }
+   ]
+  },
+  {
+   "id": "d05-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "SAP"
+    }
+   ]
+  },
+  {
+   "id": "d05-6",
+   "findings": []
+  }
+ ]
+}

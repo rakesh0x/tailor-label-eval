@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "id": "d10-1",
+   "findings": []
+  },
+  {
+   "id": "d10-2",
+   "findings": []
+  },
+  {
+   "id": "d10-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Java with TestNG"
+    }
+   ]
+  },
+  {
+   "id": "d10-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "with reproducible steps"
+    }
+   ]
+  },
+  {
+   "id": "d10-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "using Selenium and TestNG"
+    }
+   ]
+  },
+  {
+   "id": "d10-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Jenkins"
+    }
+   ]
+  }
+ ]
+}

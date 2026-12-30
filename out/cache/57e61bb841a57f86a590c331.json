@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "d04-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Qualified inbound leads ... moving prospects through the sales pipeline"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "LeadSquared"
+    }
+   ]
+  },
+  {
+   "id": "d04-2",
+   "findings": []
+  },
+  {
+   "id": "d04-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Salesforce"
+    }
+   ]
+  },
+  {
+   "id": "d04-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "negotiated"
+    }
+   ]
+  },
+  {
+   "id": "d04-5",
+   "findings": []
+  },
+  {
+   "id": "d04-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Prospected ... build repeat relationships with shop owners"
+    }
+   ]
+  }
+ ]
+}

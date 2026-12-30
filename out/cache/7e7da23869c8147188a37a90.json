@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "id": "d09-1",
+   "rewritten": "Delivered CBSE-aligned maths instruction to classes 7 and 8, averaging 35 students per section.",
+   "labels": []
+  },
+  {
+   "id": "d09-2",
+   "rewritten": "Planned and delivered maths lessons for classes 7 and 8 using GeoGebra and Google Classroom.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d09-3",
+   "rewritten": "Distributed homework and assignments to students via Google Classroom, tracking submissions.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d09-4",
+   "rewritten": "Managed parent communication at monthly PTMs, reviewing each student's progress and maths goals.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d09-5",
+   "rewritten": "Designed fractions worksheets for struggling learners, contributing to department curriculum design.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d09-6",
+   "rewritten": "Tutored 6 students at home in maths; most improved their exam scores.",
+   "labels": []
+  }
+ ]
+}

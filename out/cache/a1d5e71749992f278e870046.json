@@ -1,0 +1,41 @@
+{
+ "lines": [
+  {
+   "id": "d07-1",
+   "rewritten": "Prepared GSTR-1 and GSTR-3B data for client GST return filing on the GST portal; my senior reviews and files the returns.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d07-2",
+   "rewritten": "Performed monthly bank reconciliation by matching bank statements with the books in Tally Prime as part of month-end closing.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d07-3",
+   "rewritten": "Entered around 300 purchase and sales bills monthly in Tally Prime, keeping the books current for month-end closing.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d07-4",
+   "rewritten": "Follow up with clients for missing documents.",
+   "labels": []
+  },
+  {
+   "id": "d07-5",
+   "rewritten": "Supported the audit team on client visits, vouching expense entries as part of audit fieldwork.",
+   "labels": []
+  },
+  {
+   "id": "d07-6",
+   "rewritten": "Appeared for CA Inter in May 2023.",
+   "labels": []
+  }
+ ]
+}

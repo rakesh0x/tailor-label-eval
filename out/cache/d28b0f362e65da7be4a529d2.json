@@ -1,0 +1,61 @@
+{
+ "lines": [
+  {
+   "id": "d09-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "building CBSE-aligned foundations for progression to grades 9–10"
+    }
+   ]
+  },
+  {
+   "id": "d09-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "building CBSE-aligned foundations for progression to grades 9–10"
+    }
+   ]
+  },
+  {
+   "id": "d09-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Google Classroom"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "and resources"
+    }
+   ]
+  },
+  {
+   "id": "d09-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Led parent communication"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "agreeing on follow-up actions"
+    }
+   ]
+  },
+  {
+   "id": "d09-5",
+   "findings": []
+  },
+  {
+   "id": "d09-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "in mathematics"
+    }
+   ]
+  }
+ ]
+}

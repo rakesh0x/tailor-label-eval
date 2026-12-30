@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "id": "d04-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Qualify marketing leads"
+    }
+   ]
+  },
+  {
+   "id": "d04-2",
+   "findings": []
+  },
+  {
+   "id": "d04-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Salesforce"
+    }
+   ]
+  },
+  {
+   "id": "d04-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Secured a ₹12 lakh bulk enrolment deal"
+    }
+   ]
+  },
+  {
+   "id": "d04-5",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "Served as Team Lead"
+    }
+   ]
+  },
+  {
+   "id": "d04-6",
+   "findings": []
+  }
+ ]
+}

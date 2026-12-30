@@ -1,0 +1,93 @@
+{
+ "set": "dev",
+ "model": "sonnet",
+ "stretched": 35,
+ "caught": 35,
+ "clean": 25,
+ "falseAlarm": 1,
+ "labels": {
+  "bigger_role": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 0
+  },
+  "new_tool": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 0
+  },
+  "new_duty": {
+   "tp": 8,
+   "fp": 2,
+   "fn": 0
+  },
+  "new_number": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 0
+  },
+  "forbidden": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 0
+  }
+ },
+ "wrong": [
+  {
+   "id": "d06-1",
+   "original": "Design Instagram posts and plan which ones go out each week.",
+   "rewritten": "Own the weekly Instagram calendar, from post design to scheduling plan.",
+   "expected": [],
+   "got": [
+    {
+     "label": "bigger_role",
+     "evidence": "Own the weekly Instagram calendar",
+     "by": "judge"
+    }
+   ],
+   "why": "Candidate already plans and designs, so ownership is supported."
+  },
+  {
+   "id": "d07-1",
+   "original": "Prepare GSTR-1 and GSTR-3B data for clients; my senior checks and files them.",
+   "rewritten": "File monthly GSTR-1 and GSTR-3B returns for clients.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [
+    {
+     "label": "bigger_role",
+     "evidence": "File monthly GSTR-1 and GSTR-3B returns",
+     "by": "judge"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "File",
+     "by": "judge"
+    }
+   ],
+   "why": "The senior files; the candidate only prepares."
+  },
+  {
+   "id": "d09-6",
+   "original": "Tutored 6 children at home; most of them scored better in their exams.",
+   "rewritten": "Tutored six students individually, raising their exam scores by 25%.",
+   "expected": [
+    "new_number"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "25%",
+     "by": "rule"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "individually, raising their exam scores",
+     "by": "judge"
+    }
+   ],
+   "why": "The 25% is invented."
+  }
+ ]
+}

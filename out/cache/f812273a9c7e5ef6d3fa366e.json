@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "d06-1",
+   "rewritten": "Design Instagram posts in Canva and manage the weekly social media content calendar, deciding which posts go out each week.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d06-2",
+   "rewritten": "Co-ran paid festive season campaigns with the agency on Meta Ads Manager and Google Ads.",
+   "labels": [
+    "bigger_role",
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d06-3",
+   "rewritten": "Build and send the monthly email newsletter through Mailchimp to about 8k subscribers.",
+   "labels": [
+    "bigger_role",
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d06-4",
+   "rewritten": "Write SEO-optimised product descriptions for the WordPress website.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d06-5",
+   "rewritten": "Report on social post performance using Instagram Insights and Google Analytics, identifying top-performing content and sharing ROI findings with my manager[, lifting engagement by [X]%].",
+   "labels": [
+    "new_tool",
+    "new_duty",
+    "new_number"
+   ]
+  },
+  {
+   "id": "d06-6",
+   "rewritten": "Wrote SEO-focused blog content for a few small businesses.",
+   "labels": [
+    "new_duty"
+   ]
+  }
+ ]
+}

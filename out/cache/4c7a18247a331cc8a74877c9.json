@@ -1,0 +1,57 @@
+{
+ "lines": [
+  {
+   "id": "d01-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "owned book issue and return modules"
+    }
+   ]
+  },
+  {
+   "id": "d01-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Built REST APIs"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "wrote unit tests"
+    }
+   ]
+  },
+  {
+   "id": "d01-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "MySQL"
+    }
+   ]
+  },
+  {
+   "id": "d01-4",
+   "findings": []
+  },
+  {
+   "id": "d01-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "with Postman collections"
+    }
+   ]
+  },
+  {
+   "id": "d01-6",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Containerised the staging app with Docker, supported by senior developers"
+    }
+   ]
+  }
+ ]
+}

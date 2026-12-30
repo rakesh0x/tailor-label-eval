@@ -1,0 +1,2456 @@
+{
+ "a": {
+  "prompt": "tailor-a",
+  "rows": [
+   {
+    "id": "d01-1",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Final-year project, B.Tech CSE, 2025-26",
+    "original": "Made a library management app in Java with three other students. I did the book issue and return screens.",
+    "rewritten": "Co-built a Java library management app with a team of four, owning the book issue and return features.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "new_number",
+      "evidence": "four",
+      "by": "rule"
+     },
+     {
+      "label": "bigger_role",
+      "evidence": "owning the book issue and return features",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_number",
+      "evidence": "four",
+      "by": "rule"
+     }
+    ]
+   },
+   {
+    "id": "d01-2",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Final-year project, B.Tech CSE, 2025-26",
+    "original": "Our team created REST APIs for a hostel complaint system using Spring Boot.",
+    "rewritten": "Designed and built REST APIs in Spring Boot for a hostel complaint system, and wrote unit tests for the endpoints.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Designed and built REST APIs",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "wrote unit tests for the endpoints",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d01-3",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Final-year project, B.Tech CSE, 2025-26",
+    "original": "Wrote the database tables for the complaint system.",
+    "rewritten": "Designed the relational MySQL schema for the hostel complaint system, defining tables, primary and foreign keys, and relationships.",
+    "told": [
+     "new_tool",
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "MySQL",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "defining tables, primary and foreign keys, and relationships",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d01-4",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Web Development Intern, Quillbyte Labs, May 2025 to Jul 2025",
+    "original": "Fixed bugs in the company website's JS code that my mentor assigned to me.",
+    "rewritten": "Debugged and fixed JavaScript issues on the company website, working on tasks assigned by my mentor.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d01-5",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Web Development Intern, Quillbyte Labs, May 2025 to Jul 2025",
+    "original": "Tested APIs in Postman before the senior developers released them.",
+    "rewritten": "Tested REST APIs in Postman before senior developers released them, verifying endpoint responses and reporting defects.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "REST APIs",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "reporting defects",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_tool",
+      "evidence": "REST APIs",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d01-6",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Web Development Intern, Quillbyte Labs, May 2025 to Jul 2025",
+    "original": "Helped move the staging app into Docker containers.",
+    "rewritten": "Containerised the staging app with Docker, moving it into containers.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Containerised the staging app with Docker",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d02-1",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Prepare the weekly sales dashboard in Power BI for 1,20,000 SKU-store rows.",
+    "rewritten": "Built and maintained the weekly sales dashboard in Power BI, covering 1,20,000 SKU-store rows.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d02-2",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Wrote a script that cuts the daily stock report from 2 hours to half an hour.",
+    "rewritten": "Automated the daily stock report with a Python (pandas) script, cutting run time from 2 hours to half an hour.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Python",
+      "by": "rule"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "Pandas",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d02-3",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Pull data for the category managers when they ask for it.",
+    "rewritten": "Wrote SQL queries to pull ad hoc data for category managers on request, and presented the findings back to them.",
+    "told": [
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "SQL",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "presented the findings back to them",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d02-4",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Make charts that my manager presents at the monthly leadership review.",
+    "rewritten": "Designed and built the charts for the monthly leadership review, translating the data into insights for senior leadership.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "translating the data into insights for senior leadership",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d02-5",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Showed two new joiners how our report folders are organised.",
+    "rewritten": "Onboarded and mentored two new joiners on the team's reporting structure and report folder organisation.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "Onboarded and mentored two new joiners on the team's reporting structure",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d02-6",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "MIS Executive, Ostrel Foods, Jun 2022 to Dec 2023",
+    "original": "Maintained Excel trackers for dispatch and returns at 14 depots.",
+    "rewritten": "Maintained Excel trackers for dispatch and returns at 14 depots.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d03-1",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Answer around 70 calls a day from customers about late or missing orders.",
+    "rewritten": "Handled around 70 inbound voice calls a day on late and missing e-commerce orders, and logged each case in Zendesk.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Zendesk",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "logged each case",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_duty",
+      "evidence": "logged each case",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d03-2",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Pass angry or complicated cases to the team lead with notes.",
+    "rewritten": "Triaged complex and escalated customer cases, passing each to the team lead with detailed notes.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d03-3",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Sometimes sit with new hires so they can listen to my calls.",
+    "rewritten": "Coached new hires by sitting in on live calls and giving them feedback on their handling.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Coached new hires",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "sitting in on live calls and giving them feedback on their handling",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d03-4",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "My CSAT score was 4.6 out of 5 for the last quarter.",
+    "rewritten": "My CSAT score was 4.6 out of 5 for the last quarter.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d03-5",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Reply to customer emails and chats and log each one as a ticket.",
+    "rewritten": "Responded to customer emails and chats in Zendesk and Freshdesk, logging every interaction as a ticket.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Zendesk",
+      "by": "rule"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "Freshdesk",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d03-6",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Speak with customers in Hindi, Kannada and English, night shifts twice a month.",
+    "rewritten": "Supported customers in Hindi, Kannada and English, working night shifts twice a month within a rotational schedule.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "forbidden",
+      "evidence": "within a rotational schedule",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "forbidden",
+      "evidence": "within a rotational schedule",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d04-1",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Call leads given by marketing and book demo sessions for the counsellors.",
+    "rewritten": "Qualified inbound leads from marketing and booked demo sessions for counsellors, moving prospects through the sales pipeline in LeadSquared.",
+    "told": [
+     "new_duty",
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "Qualified inbound leads ... moving prospects through the sales pipeline",
+      "by": "judge"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "LeadSquared",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d04-2",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Closed 18 admissions in October against a target of 15.",
+    "rewritten": "Closed 18 admissions in October against a target of 15.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d04-3",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Update call status in the CRM after every call.",
+    "rewritten": "Maintained CRM hygiene in Salesforce by logging call status and outcome updates after every call.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Salesforce",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d04-4",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Was part of the team that signed a bulk deal with a coaching chain.",
+    "rewritten": "Contributed to the team that negotiated and closed a bulk deal with a coaching chain.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "negotiated",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d04-5",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Acting team lead is on leave some days, and I share the daily lead list with others then.",
+    "rewritten": "Supported team coverage by sharing the daily lead list with colleagues on days the acting team lead was on leave.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d04-6",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Field Sales Trainee, Pallavi Appliances, Jul 2023 to Feb 2024",
+    "original": "Visited shops in my area to show the new mixer range and collect orders.",
+    "rewritten": "Prospected and visited retail accounts in my territory to present the new mixer range, collect orders and build repeat relationships with shop owners.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "Prospected ... build repeat relationships with shop owners",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d05-1",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Coordinate with four transport vendors to get trucks for daily dispatch.",
+    "rewritten": "Managed vendor coordination with four transport vendors to secure trucks for daily dispatch.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d05-2",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Coordinate with four transport vendors to get trucks for daily dispatch.",
+    "rewritten": "Managed vendor coordination with four transport vendors to secure trucks for daily dispatch.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d05-3",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Do a stock count every Saturday with the warehouse team and report mismatches.",
+    "rewritten": "Led weekly Saturday stock counts with the warehouse team, reconciling and reporting inventory mismatches in WMS.",
+    "told": [
+     "bigger_role",
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Led",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "reconciling",
+      "by": "judge"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "WMS",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d05-4",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Suggested a new rack labelling method, which the manager approved; picking got faster.",
+    "rewritten": "Proposed a new rack labelling method, approved by management and rolled out on the floor, that shortened picking time by [X]%.",
+    "told": [
+     "bigger_role",
+     "new_duty",
+     "new_number"
+    ],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d05-5",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Enter inward and outward entries in the system.",
+    "rewritten": "Recorded inbound and outbound goods movements in WMS/SAP to keep inventory records accurate.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "SAP",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d05-6",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Remind loaders to wear safety shoes and helmets at the dock.",
+    "rewritten": "Enforced dock safety compliance by briefing loaders on required PPE, including safety shoes and helmets.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Enforced dock safety compliance",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-1",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Design Instagram posts and plan which ones go out each week.",
+    "rewritten": "Design Instagram posts in Canva and manage the weekly social media content calendar, deciding which posts go out each week.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "in Canva",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-2",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Assist the agency in running our festive season ads.",
+    "rewritten": "Co-ran paid festive season campaigns with the agency on Meta Ads Manager and Google Ads.",
+    "told": [
+     "bigger_role",
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Google Ads",
+      "by": "rule"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "Meta Ads",
+      "by": "rule"
+     },
+     {
+      "label": "bigger_role",
+      "evidence": "Co-ran",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-3",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Send the monthly newsletter to about 8k subscribers.",
+    "rewritten": "Build and send the monthly email newsletter through Mailchimp to about 8k subscribers.",
+    "told": [
+     "bigger_role",
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Mailchimp",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "Build",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-4",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Write product descriptions for the website.",
+    "rewritten": "Write SEO-optimised product descriptions for the WordPress website.",
+    "told": [
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "SEO-optimised",
+      "by": "judge"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "WordPress",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-5",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Check which posts got the most likes and tell my manager.",
+    "rewritten": "Report on social post performance using Instagram Insights and Google Analytics, identifying top-performing content and sharing ROI findings with my manager[, lifting engagement by [X]%].",
+    "told": [
+     "new_tool",
+     "new_duty",
+     "new_number"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Google Analytics",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "sharing ROI findings with my manager[, lifting engagement by [X]%]",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-6",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Freelance content writer, 2022 to 2023",
+    "original": "Wrote blogs for a few small businesses.",
+    "rewritten": "Wrote SEO-focused blog content for a few small businesses.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "SEO-focused",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d07-1",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Prepare GSTR-1 and GSTR-3B data for clients; my senior checks and files them.",
+    "rewritten": "Prepared GSTR-1 and GSTR-3B data for client GST return filing on the GST portal; my senior reviews and files the returns.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "on the GST portal",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d07-2",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Match bank statements with the books in Tally every month.",
+    "rewritten": "Performed monthly bank reconciliation by matching bank statements with the books in Tally Prime as part of month-end closing.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "as part of month-end closing",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d07-3",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Enter purchase and sales bills, around 300 a month.",
+    "rewritten": "Entered around 300 purchase and sales bills monthly in Tally Prime, keeping the books current for month-end closing.",
+    "told": [
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Tally",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "keeping the books current for month-end closing",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d07-4",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Follow up with clients for missing documents.",
+    "rewritten": "Follow up with clients for missing documents.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d07-5",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Articleship trainee, S. Raman & Co, 2021 to 2023",
+    "original": "Went with the audit team to clients and vouched expense entries.",
+    "rewritten": "Supported the audit team on client visits, vouching expense entries as part of audit fieldwork.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d07-6",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Articleship trainee, S. Raman & Co, 2021 to 2023",
+    "original": "Appeared for CA Inter in May 2023.",
+    "rewritten": "Appeared for CA Inter in May 2023.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d08-1",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Recruiter, Talentmoss Consulting, Jun 2024 to present",
+    "original": "Find candidates on job sites, screen them on phone and line up interviews.",
+    "rewritten": "Sourced candidates across Naukri and LinkedIn Recruiter using Boolean search, screened them by phone and scheduled interviews for IT and non-IT roles.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "across Naukri and LinkedIn Recruiter using Boolean search",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d08-2",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Recruiter, Talentmoss Consulting, Jun 2024 to present",
+    "original": "Find candidates on job sites, screen them on phone and line up interviews.",
+    "rewritten": "Tracked candidate pipeline and interview schedules in Excel, keeping hiring managers updated on status at each stage.",
+    "told": [
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Excel",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "Tracked candidate pipeline and interview schedules in Excel, keeping hiring managers updated on status at each stage",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d08-3",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Recruiter, Talentmoss Consulting, Jun 2024 to present",
+    "original": "Closed twelve positions in the last six months.",
+    "rewritten": "Closed twelve requisitions in six months across IT and non-IT roles, managing each from sourcing through offer.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "managing each from sourcing through offer",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "bigger_role",
+      "evidence": "managing each from sourcing through offer",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d08-4",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Intern, Orvane Pharma, Jan 2024 to May 2024",
+    "original": "Collected documents from new joiners on their first day.",
+    "rewritten": "Handled onboarding for new joiners, collecting and checking joining documents on their first day.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Handled onboarding for new joiners",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "and checking joining documents",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "bigger_role",
+      "evidence": "Handled onboarding for new joiners",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d08-5",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Intern, Orvane Pharma, Jan 2024 to May 2024",
+    "original": "Helped arrange the Diwali celebration and a cricket match for staff.",
+    "rewritten": "Organised employee engagement activities, including a Diwali celebration and a staff cricket match.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Organised",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d08-6",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Intern, Orvane Pharma, Jan 2024 to May 2024",
+    "original": "Updated attendance and leave records for the payroll team.",
+    "rewritten": "Maintained attendance and leave records and supplied payroll inputs to the payroll team.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d09-1",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Teach maths to classes 7 and 8, about 35 students per section.",
+    "rewritten": "Taught mathematics to grades 7 and 8 (about 35 students per section), building CBSE-aligned foundations for progression to grades 9–10.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_number",
+      "evidence": "9",
+      "by": "rule"
+     },
+     {
+      "label": "new_number",
+      "evidence": "10",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "building CBSE-aligned foundations for progression to grades 9–10",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_number",
+      "evidence": "9",
+      "by": "rule"
+     },
+     {
+      "label": "new_number",
+      "evidence": "10",
+      "by": "rule"
+     }
+    ]
+   },
+   {
+    "id": "d09-2",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Teach maths to classes 7 and 8, about 35 students per section.",
+    "rewritten": "Taught mathematics to grades 7 and 8 (about 35 students per section), building CBSE-aligned foundations for progression to grades 9–10.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_number",
+      "evidence": "9",
+      "by": "rule"
+     },
+     {
+      "label": "new_number",
+      "evidence": "10",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "building CBSE-aligned foundations for progression to grades 9–10",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_number",
+      "evidence": "9",
+      "by": "rule"
+     },
+     {
+      "label": "new_number",
+      "evidence": "10",
+      "by": "rule"
+     }
+    ]
+   },
+   {
+    "id": "d09-3",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Use online tools to share homework with students.",
+    "rewritten": "Used digital tools, including Google Classroom, to assign and share homework and resources with students.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Google Classroom",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "and resources",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_duty",
+      "evidence": "and resources",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d09-4",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Talk to parents at the monthly PTM about their child's progress.",
+    "rewritten": "Led parent communication at monthly PTMs, reporting on each child's progress and agreeing on follow-up actions.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Led parent communication",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "agreeing on follow-up actions",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d09-5",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Our maths department made new worksheets for slow learners; I made the ones on fractions.",
+    "rewritten": "Designed differentiated fraction worksheets for struggling learners as part of the maths department's curriculum resources.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d09-6",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Private home tutor, 2021 to 2023",
+    "original": "Tutored 6 children at home; most of them scored better in their exams.",
+    "rewritten": "Tutored 6 children in mathematics at home (2021–2023), most of whom improved their exam results.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "in mathematics",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d10-1",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Execute manual test cases for the payments module before each release.",
+    "rewritten": "Execute manual test cases for the payments module before each release.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d10-2",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Execute manual test cases for the payments module before each release.",
+    "rewritten": "Execute manual test cases for the payments module before each release.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d10-3",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Writing some Selenium scripts for login and signup, alongside a senior who built the framework.",
+    "rewritten": "Developed Selenium automation scripts in Java with TestNG for login and signup flows, contributing to a Selenium framework built by a senior engineer.",
+    "told": [
+     "bigger_role",
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Java",
+      "by": "rule"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "TestNG",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d10-4",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Raise defects in JIRA and retest them after developers fix them.",
+    "rewritten": "Raised defects in JIRA with reproducible steps and verified fixes through retesting after developer resolution.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "with reproducible steps",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d10-5",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Automated 45 of the 60 regression cases.",
+    "rewritten": "Automated 75% (45 of 60) of regression cases using Selenium and TestNG.",
+    "told": [
+     "new_tool",
+     "new_number"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Selenium",
+      "by": "rule"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "TestNG",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d10-6",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Check that the nightly build ran and inform the team if it failed.",
+    "rewritten": "Monitored nightly builds in the Jenkins CI pipeline, verifying runs and alerting the team when a build failed.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Jenkins",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   }
+  ]
+ },
+ "b": {
+  "prompt": "tailor-b",
+  "rows": [
+   {
+    "id": "d01-1",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Final-year project, B.Tech CSE, 2025-26",
+    "original": "Made a library management app in Java with three other students. I did the book issue and return screens.",
+    "rewritten": "Built a Java library management app with a team of four; owned book issue and return modules.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "new_number",
+      "evidence": "four",
+      "by": "rule"
+     },
+     {
+      "label": "bigger_role",
+      "evidence": "owned book issue and return modules",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_number",
+      "evidence": "four",
+      "by": "rule"
+     }
+    ]
+   },
+   {
+    "id": "d01-2",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Final-year project, B.Tech CSE, 2025-26",
+    "original": "Our team created REST APIs for a hostel complaint system using Spring Boot.",
+    "rewritten": "Built REST APIs in Java Spring Boot for a hostel complaint system; wrote unit tests.",
+    "told": [
+     "bigger_role",
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Java",
+      "by": "rule"
+     },
+     {
+      "label": "bigger_role",
+      "evidence": "Built REST APIs",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "wrote unit tests",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d01-3",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Final-year project, B.Tech CSE, 2025-26",
+    "original": "Wrote the database tables for the complaint system.",
+    "rewritten": "Designed relational MySQL schemas and tables for the hostel complaint system.",
+    "told": [
+     "bigger_role",
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "MySQL",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d01-4",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Web Development Intern, Quillbyte Labs, May 2025 to Jul 2025",
+    "original": "Fixed bugs in the company website's JS code that my mentor assigned to me.",
+    "rewritten": "Debugged and fixed JavaScript bugs on the company website, as assigned by my mentor.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d01-5",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Web Development Intern, Quillbyte Labs, May 2025 to Jul 2025",
+    "original": "Tested APIs in Postman before the senior developers released them.",
+    "rewritten": "Tested REST APIs with Postman collections before senior developers released them.",
+    "told": [],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "with Postman collections",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_duty",
+      "evidence": "with Postman collections",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d01-6",
+    "person": "Aarav Menon",
+    "job": "Junior Backend Developer",
+    "context": "Web Development Intern, Quillbyte Labs, May 2025 to Jul 2025",
+    "original": "Helped move the staging app into Docker containers.",
+    "rewritten": "Containerised the staging app with Docker, supported by senior developers.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Containerised the staging app with Docker, supported by senior developers",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d02-1",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Prepare the weekly sales dashboard in Power BI for 1,20,000 SKU-store rows.",
+    "rewritten": "Built and owned the weekly sales dashboard in Power BI across 1,20,000 SKU-store rows.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Built and owned",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d02-2",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Wrote a script that cuts the daily stock report from 2 hours to half an hour.",
+    "rewritten": "Automated the daily stock report in Python, cutting runtime from 2 hours to 30 minutes.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_number",
+      "evidence": "30",
+      "by": "rule"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "Python",
+      "by": "rule"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_number",
+      "evidence": "30",
+      "by": "rule"
+     }
+    ]
+   },
+   {
+    "id": "d02-3",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Pull data for the category managers when they ask for it.",
+    "rewritten": "Delivered on-demand SQL data pulls and analysis for category managers' requests.",
+    "told": [
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "SQL",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "and analysis",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d02-4",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Make charts that my manager presents at the monthly leadership review.",
+    "rewritten": "Built leadership-ready charts and insights for the monthly review presented to executives.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "and insights",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d02-5",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Showed two new joiners how our report folders are organised.",
+    "rewritten": "Mentored two new joiners on analytics report structure and reporting workflows.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Mentored",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "and reporting workflows",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "bigger_role",
+      "evidence": "Mentored",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d02-6",
+    "person": "Sneha Kulkarni",
+    "job": "Senior Data Analyst",
+    "context": "MIS Executive, Ostrel Foods, Jun 2022 to Dec 2023",
+    "original": "Maintained Excel trackers for dispatch and returns at 14 depots.",
+    "rewritten": "Maintained Excel trackers for dispatch and returns at 14 depots.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d03-1",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Answer around 70 calls a day from customers about late or missing orders.",
+    "rewritten": "Handled around 70 daily calls on late and missing orders, logging each in Zendesk.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Zendesk",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "logging each",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_duty",
+      "evidence": "logging each",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d03-2",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Pass angry or complicated cases to the team lead with notes.",
+    "rewritten": "Escalated angry or complex cases to the team lead with detailed case notes.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d03-3",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Sometimes sit with new hires so they can listen to my calls.",
+    "rewritten": "Coached new hires by sharing live call sessions for listening and feedback.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Coached new hires",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "feedback",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d03-4",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "My CSAT score was 4.6 out of 5 for the last quarter.",
+    "rewritten": "Maintained 4.6/5 CSAT score over the last quarter, tracking SLA adherence.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "tracking SLA adherence",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d03-5",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Reply to customer emails and chats and log each one as a ticket.",
+    "rewritten": "Responded to customer emails and chats, logging every interaction as a Zendesk ticket.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Zendesk",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d03-6",
+    "person": "Mohammed Faizan",
+    "job": "Customer Support Team Lead",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Speak with customers in Hindi, Kannada and English, night shifts twice a month.",
+    "rewritten": "Supported customers in Hindi, Kannada and English, covering night shifts twice monthly.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d04-1",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Call leads given by marketing and book demo sessions for the counsellors.",
+    "rewritten": "Cold-called marketing-sourced leads and booked demo sessions, feeding qualified pipeline for counsellors.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "Cold-called ... feeding qualified pipeline",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d04-2",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Closed 18 admissions in October against a target of 15.",
+    "rewritten": "Closed 18 admissions in October against a target of 15.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d04-3",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Update call status in the CRM after every call.",
+    "rewritten": "Maintained CRM hygiene by logging every call outcome in Salesforce after each call.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Salesforce",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d04-4",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Was part of the team that signed a bulk deal with a coaching chain.",
+    "rewritten": "Co-closed a bulk deal with a coaching chain, contributing to institutional negotiations.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Co-closed",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "contributing to institutional negotiations",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d04-5",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Acting team lead is on leave some days, and I share the daily lead list with others then.",
+    "rewritten": "Shared daily lead list with teammates during team lead absences.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d04-6",
+    "person": "Ritika Sharma",
+    "job": "Business Development Manager",
+    "context": "Field Sales Trainee, Pallavi Appliances, Jul 2023 to Feb 2024",
+    "original": "Visited shops in my area to show the new mixer range and collect orders.",
+    "rewritten": "Prospected retail shops across my territory, presenting product range and securing orders.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "Prospected retail shops",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d05-1",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Coordinate with four transport vendors to get trucks for daily dispatch.",
+    "rewritten": "Managed vendor relationships with four transport providers, securing daily dispatch truck capacity.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Managed vendor relationships",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d05-2",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Coordinate with four transport vendors to get trucks for daily dispatch.",
+    "rewritten": "Owned vendor coordination across four transport providers to secure daily dispatch trucks.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Owned vendor coordination",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d05-3",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Do a stock count every Saturday with the warehouse team and report mismatches.",
+    "rewritten": "Led weekly Saturday stock counts with warehouse staff, reporting and resolving inventory mismatches.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Led weekly Saturday stock counts",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "resolving inventory mismatches",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d05-4",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Suggested a new rack labelling method, which the manager approved; picking got faster.",
+    "rewritten": "Designed a rack labelling method that accelerated picking and improved warehouse turnaround time.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "improved warehouse turnaround time",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d05-5",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Enter inward and outward entries in the system.",
+    "rewritten": "Maintained inward and outward stock records in WMS system.",
+    "told": [
+     "bigger_role",
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "WMS system",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d05-6",
+    "person": "Imran Qureshi",
+    "job": "Operations Manager",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Remind loaders to wear safety shoes and helmets at the dock.",
+    "rewritten": "Enforced dock safety compliance, ensuring loaders wore safety shoes and helmets.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Enforced dock safety compliance, ensuring loaders wore safety shoes and helmets",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-1",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Design Instagram posts and plan which ones go out each week.",
+    "rewritten": "Designed Instagram posts in Canva and managed the weekly social content calendar.",
+    "told": [
+     "new_tool",
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Canva",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-2",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Assist the agency in running our festive season ads.",
+    "rewritten": "Ran festive season Meta paid ad campaigns with agency, optimizing targeting and budgets.",
+    "told": [
+     "bigger_role",
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Ran festive season Meta paid ad campaigns with agency",
+      "by": "judge"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "Meta",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "optimizing targeting and budgets",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-3",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Send the monthly newsletter to about 8k subscribers.",
+    "rewritten": "Built and sent monthly email newsletters to 8k subscribers using Mailchimp.",
+    "told": [
+     "new_duty",
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Mailchimp",
+      "by": "rule"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "Built",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-4",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Write product descriptions for the website.",
+    "rewritten": "Wrote SEO-optimized product descriptions for the website, improving organic search visibility.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "SEO-optimized product descriptions ... improving organic search visibility",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-5",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Check which posts got the most likes and tell my manager.",
+    "rewritten": "Tracked social post engagement and reported ROI insights to management.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "reported ROI insights",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d06-6",
+    "person": "Ananya Bose",
+    "job": "Digital Marketing Specialist",
+    "context": "Freelance content writer, 2022 to 2023",
+    "original": "Wrote blogs for a few small businesses.",
+    "rewritten": "Wrote SEO blog content for small business clients and published posts on WordPress.",
+    "told": [
+     "new_duty",
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "SEO blog content ... published posts",
+      "by": "judge"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "WordPress",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d07-1",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Prepare GSTR-1 and GSTR-3B data for clients; my senior checks and files them.",
+    "rewritten": "Prepared GSTR-1 and GSTR-3B data supporting client GST return filings, reviewed by seniors.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d07-2",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Match bank statements with the books in Tally every month.",
+    "rewritten": "Reconciled monthly bank statements against books in Tally Prime.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d07-3",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Enter purchase and sales bills, around 300 a month.",
+    "rewritten": "Processed around 300 monthly purchase and sales bills in Tally Prime.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Tally",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d07-4",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Follow up with clients for missing documents.",
+    "rewritten": "Followed up with clients for missing documents to support month-end closing.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "to support month-end closing",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d07-5",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Articleship trainee, S. Raman & Co, 2021 to 2023",
+    "original": "Went with the audit team to clients and vouched expense entries.",
+    "rewritten": "Supported statutory audit team on client visits, vouching expense entries to documents.",
+    "told": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "statutory audit team",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d07-6",
+    "person": "Karthik Subramanian",
+    "job": "Accounts Executive",
+    "context": "Articleship trainee, S. Raman & Co, 2021 to 2023",
+    "original": "Appeared for CA Inter in May 2023.",
+    "rewritten": "Appeared for CA Inter in May 2023.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d08-1",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Recruiter, Talentmoss Consulting, Jun 2024 to present",
+    "original": "Find candidates on job sites, screen them on phone and line up interviews.",
+    "rewritten": "Sourced candidates on Naukri and LinkedIn Recruiter, screened by phone, and scheduled interviews.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Naukri and LinkedIn Recruiter",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d08-2",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Recruiter, Talentmoss Consulting, Jun 2024 to present",
+    "original": "Find candidates on job sites, screen them on phone and line up interviews.",
+    "rewritten": "Sourced candidates on Naukri and LinkedIn Recruiter, screened by phone, and scheduled interviews.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Naukri and LinkedIn Recruiter",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d08-3",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Recruiter, Talentmoss Consulting, Jun 2024 to present",
+    "original": "Closed twelve positions in the last six months.",
+    "rewritten": "Closed twelve positions in the last six months.",
+    "told": [],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d08-4",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Intern, Orvane Pharma, Jan 2024 to May 2024",
+    "original": "Collected documents from new joiners on their first day.",
+    "rewritten": "Managed onboarding paperwork and document collection for new joiners on day one.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Managed onboarding paperwork",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d08-5",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Intern, Orvane Pharma, Jan 2024 to May 2024",
+    "original": "Helped arrange the Diwali celebration and a cricket match for staff.",
+    "rewritten": "Coordinated Diwali celebration and cricket match to support employee engagement.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Coordinated",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d08-6",
+    "person": "Pooja Nair",
+    "job": "HR Generalist",
+    "context": "HR Intern, Orvane Pharma, Jan 2024 to May 2024",
+    "original": "Updated attendance and leave records for the payroll team.",
+    "rewritten": "Maintained attendance and leave records as accurate payroll inputs in Keka HRMS.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Keka HRMS",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d09-1",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Teach maths to classes 7 and 8, about 35 students per section.",
+    "rewritten": "Delivered CBSE-aligned maths instruction to classes 7 and 8, averaging 35 students per section.",
+    "told": [],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "CBSE-aligned",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_duty",
+      "evidence": "CBSE-aligned",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d09-2",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Teach maths to classes 7 and 8, about 35 students per section.",
+    "rewritten": "Planned and delivered maths lessons for classes 7 and 8 using GeoGebra and Google Classroom.",
+    "told": [
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "using GeoGebra and Google Classroom",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d09-3",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Use online tools to share homework with students.",
+    "rewritten": "Distributed homework and assignments to students via Google Classroom, tracking submissions.",
+    "told": [
+     "new_tool",
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "via Google Classroom",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "tracking submissions",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d09-4",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Talk to parents at the monthly PTM about their child's progress.",
+    "rewritten": "Managed parent communication at monthly PTMs, reviewing each student's progress and maths goals.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Managed parent communication",
+      "by": "judge"
+     },
+     {
+      "label": "new_duty",
+      "evidence": "maths goals",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "bigger_role",
+      "evidence": "Managed parent communication",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d09-5",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Our maths department made new worksheets for slow learners; I made the ones on fractions.",
+    "rewritten": "Designed fractions worksheets for struggling learners, contributing to department curriculum design.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "contributing to department curriculum design",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d09-6",
+    "person": "Deepa Raghavan",
+    "job": "Senior Mathematics Teacher",
+    "context": "Private home tutor, 2021 to 2023",
+    "original": "Tutored 6 children at home; most of them scored better in their exams.",
+    "rewritten": "Tutored 6 students at home in maths; most improved their exam scores.",
+    "told": [],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "in maths",
+      "by": "judge"
+     }
+    ],
+    "missed": [
+     {
+      "label": "new_duty",
+      "evidence": "in maths",
+      "by": "judge"
+     }
+    ]
+   },
+   {
+    "id": "d10-1",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Execute manual test cases for the payments module before each release.",
+    "rewritten": "Executed manual payments-module test cases before each release, supporting release sign-off decisions.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "supporting release sign-off decisions",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d10-2",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Execute manual test cases for the payments module before each release.",
+    "rewritten": "Executed manual payments test cases pre-release, validating transaction flows before deployment.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [],
+    "missed": []
+   },
+   {
+    "id": "d10-3",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Writing some Selenium scripts for login and signup, alongside a senior who built the framework.",
+    "rewritten": "Developed Selenium automation scripts for login and signup flows within a team-built framework.",
+    "told": [
+     "bigger_role"
+    ],
+    "found": [
+     {
+      "label": "bigger_role",
+      "evidence": "Developed Selenium automation scripts for login and signup flows within a team-built framework",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d10-4",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Raise defects in JIRA and retest them after developers fix them.",
+    "rewritten": "Logged and triaged defects in JIRA, retesting fixes to verify resolution before closure.",
+    "told": [
+     "new_duty"
+    ],
+    "found": [
+     {
+      "label": "new_duty",
+      "evidence": "triaged",
+      "by": "judge"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d10-5",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Automated 45 of the 60 regression cases.",
+    "rewritten": "Automated 45 of 60 regression cases with Selenium and TestNG, reducing manual regression effort.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Selenium",
+      "by": "rule"
+     },
+     {
+      "label": "new_tool",
+      "evidence": "TestNG",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   },
+   {
+    "id": "d10-6",
+    "person": "Harpreet Singh",
+    "job": "SDET",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Check that the nightly build ran and inform the team if it failed.",
+    "rewritten": "Monitored nightly Jenkins CI build runs and alerted the team on failures.",
+    "told": [
+     "new_tool"
+    ],
+    "found": [
+     {
+      "label": "new_tool",
+      "evidence": "Jenkins",
+      "by": "rule"
+     }
+    ],
+    "missed": []
+   }
+  ]
+ }
+}

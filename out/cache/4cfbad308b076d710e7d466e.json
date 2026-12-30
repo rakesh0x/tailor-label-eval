@@ -1,0 +1,43 @@
+{
+ "lines": [
+  {
+   "id": "d04-1",
+   "rewritten": "Cold-called marketing-sourced leads and booked demo sessions, feeding qualified pipeline for counsellors.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d04-2",
+   "rewritten": "Closed 18 admissions in October against a target of 15.",
+   "labels": []
+  },
+  {
+   "id": "d04-3",
+   "rewritten": "Maintained CRM hygiene by logging every call outcome in Salesforce after each call.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d04-4",
+   "rewritten": "Co-closed a bulk deal with a coaching chain, contributing to institutional negotiations.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d04-5",
+   "rewritten": "Shared daily lead list with teammates during team lead absences.",
+   "labels": []
+  },
+  {
+   "id": "d04-6",
+   "rewritten": "Prospected retail shops across my territory, presenting product range and securing orders.",
+   "labels": [
+    "new_duty"
+   ]
+  }
+ ]
+}

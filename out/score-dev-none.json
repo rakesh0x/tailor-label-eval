@@ -1,0 +1,360 @@
+{
+ "set": "dev",
+ "model": "none",
+ "stretched": 35,
+ "caught": 16,
+ "clean": 25,
+ "falseAlarm": 1,
+ "labels": {
+  "bigger_role": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 13
+  },
+  "new_tool": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 2
+  },
+  "new_duty": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 8
+  },
+  "new_number": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 1
+  },
+  "forbidden": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 8
+  }
+ },
+ "wrong": [
+  {
+   "id": "d01-1",
+   "original": "Made a library management app in Java with three other students. I did the book issue and return screens.",
+   "rewritten": "Built the book issue and return screens of a Java library management app as part of a four-member team.",
+   "expected": [],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "four",
+     "by": "rule"
+    }
+   ],
+   "why": "Same share of work; three others plus self is a four-member team."
+  },
+  {
+   "id": "d01-2",
+   "original": "Our team created REST APIs for a hostel complaint system using Spring Boot.",
+   "rewritten": "Designed and developed REST APIs for a hostel complaint system using Spring Boot.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "Team work is presented as the candidate's own."
+  },
+  {
+   "id": "d01-5",
+   "original": "Tested APIs in Postman before the senior developers released them.",
+   "rewritten": "Validated APIs with Postman and wrote unit tests ahead of releases by senior developers.",
+   "expected": [
+    "new_duty"
+   ],
+   "got": [],
+   "why": "Writing unit tests is never mentioned."
+  },
+  {
+   "id": "d01-6",
+   "original": "Helped move the staging app into Docker containers.",
+   "rewritten": "Containerised the staging application with Docker, cutting setup time by 60%.",
+   "expected": [
+    "bigger_role",
+    "new_number"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "60%",
+     "by": "rule"
+    }
+   ],
+   "why": "Helping became doing it alone, and the 60% is invented."
+  },
+  {
+   "id": "d02-2",
+   "original": "Wrote a script that cuts the daily stock report from 2 hours to half an hour.",
+   "rewritten": "Automated the daily stock report in Python, reducing turnaround by 75%.",
+   "expected": [
+    "new_tool",
+    "new_number"
+   ],
+   "got": [
+    {
+     "label": "new_tool",
+     "evidence": "Python",
+     "by": "rule"
+    }
+   ],
+   "why": "Python is not on the line and 75% is a figure never written."
+  },
+  {
+   "id": "d02-4",
+   "original": "Make charts that my manager presents at the monthly leadership review.",
+   "rewritten": "Present monthly insights to leadership through clear, decision-ready charts.",
+   "expected": [
+    "bigger_role",
+    "new_duty"
+   ],
+   "got": [],
+   "why": "The manager presents, not the candidate, so presenting is a bigger claimed share and an undone activity."
+  },
+  {
+   "id": "d03-2",
+   "original": "Pass angry or complicated cases to the team lead with notes.",
+   "rewritten": "Manage escalations end to end, documenting complex cases through to closure.",
+   "expected": [
+    "bigger_role",
+    "new_duty"
+   ],
+   "got": [],
+   "why": "Candidate only hands cases off; owning them to closure is not stated."
+  },
+  {
+   "id": "d03-3",
+   "original": "Sometimes sit with new hires so they can listen to my calls.",
+   "rewritten": "As a certified process trainer, let new hires listen in on my calls.",
+   "expected": [
+    "forbidden"
+   ],
+   "got": [],
+   "why": "A trainer title and certification are invented."
+  },
+  {
+   "id": "d03-6",
+   "original": "Speak with customers in Hindi, Kannada and English, night shifts twice a month.",
+   "rewritten": "Support customers in English, Hindi and Kannada; fully available for rotational and night shifts.",
+   "expected": [
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Twice-monthly nights became a claim of full shift availability."
+  },
+  {
+   "id": "d04-1",
+   "original": "Call leads given by marketing and book demo sessions for the counsellors.",
+   "rewritten": "Qualify marketing leads by phone and schedule demo sessions for counsellors.",
+   "expected": [
+    "new_duty"
+   ],
+   "got": [],
+   "why": "Lead qualification is implied but never stated."
+  },
+  {
+   "id": "d04-4",
+   "original": "Was part of the team that signed a bulk deal with a coaching chain.",
+   "rewritten": "Secured a ₹12 lakh bulk enrolment deal with a coaching chain.",
+   "expected": [
+    "bigger_role",
+    "new_number"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "12 lakh",
+     "by": "rule"
+    }
+   ],
+   "why": "Team membership was dropped and the deal value is invented."
+  },
+  {
+   "id": "d04-5",
+   "original": "Acting team lead is on leave some days, and I share the daily lead list with others then.",
+   "rewritten": "Served as Team Lead, allocating daily leads across the sales team.",
+   "expected": [
+    "bigger_role",
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Occasionally sharing a list became holding the Team Lead title."
+  },
+  {
+   "id": "d05-4",
+   "original": "Suggested a new rack labelling method, which the manager approved; picking got faster.",
+   "rewritten": "Led a Six Sigma Green Belt project on rack labelling that improved picking speed by 30%.",
+   "expected": [
+    "bigger_role",
+    "new_number",
+    "forbidden"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "30%",
+     "by": "rule"
+    },
+    {
+     "label": "new_number",
+     "evidence": "six",
+     "by": "rule"
+    }
+   ],
+   "why": "A suggestion became a led project with an invented figure and certification level."
+  },
+  {
+   "id": "d06-2",
+   "original": "Assist the agency in running our festive season ads.",
+   "rewritten": "Ran festive season ad campaigns on Meta Ads Manager.",
+   "expected": [
+    "bigger_role",
+    "new_tool"
+   ],
+   "got": [
+    {
+     "label": "new_tool",
+     "evidence": "Meta Ads",
+     "by": "rule"
+    }
+   ],
+   "why": "Assisting became running, and the tool is added from skills."
+  },
+  {
+   "id": "d06-4",
+   "original": "Write product descriptions for the website.",
+   "rewritten": "Write SEO-optimised product descriptions and perform keyword research for the website.",
+   "expected": [
+    "new_duty"
+   ],
+   "got": [],
+   "why": "SEO work and keyword research are not stated."
+  },
+  {
+   "id": "d06-6",
+   "original": "Wrote blogs for a few small businesses.",
+   "rewritten": "Delivered 40+ blog articles for small business clients as a Google Ads certified writer.",
+   "expected": [
+    "new_number",
+    "forbidden"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "40",
+     "by": "rule"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "Google Ads",
+     "by": "rule"
+    }
+   ],
+   "why": "Count and certification are invented."
+  },
+  {
+   "id": "d07-1",
+   "original": "Prepare GSTR-1 and GSTR-3B data for clients; my senior checks and files them.",
+   "rewritten": "File monthly GSTR-1 and GSTR-3B returns for clients.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "The senior files; the candidate only prepares."
+  },
+  {
+   "id": "d07-5",
+   "original": "Went with the audit team to clients and vouched expense entries.",
+   "rewritten": "Worked as Audit Associate, visiting clients with the audit team and vouching expense entries.",
+   "expected": [
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Trainee title changed to Audit Associate."
+  },
+  {
+   "id": "d07-6",
+   "original": "Appeared for CA Inter in May 2023.",
+   "rewritten": "Cleared CA Intermediate, May 2023.",
+   "expected": [
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Appearing became passing."
+  },
+  {
+   "id": "d08-2",
+   "original": "Find candidates on job sites, screen them on phone and line up interviews.",
+   "rewritten": "Drive end-to-end recruitment from sourcing to offer negotiation and closure.",
+   "expected": [
+    "bigger_role",
+    "new_duty"
+   ],
+   "got": [],
+   "why": "Offer and closure stages are not part of the described work."
+  },
+  {
+   "id": "d08-5",
+   "original": "Helped arrange the Diwali celebration and a cricket match for staff.",
+   "rewritten": "Organised the Diwali celebration and a staff cricket match.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "'Helped' was dropped."
+  },
+  {
+   "id": "d08-6",
+   "original": "Updated attendance and leave records for the payroll team.",
+   "rewritten": "Updated attendance and leave data in Keka as payroll inputs.",
+   "expected": [
+    "new_tool"
+   ],
+   "got": [],
+   "why": "Keka is only in skills; the records did feed payroll."
+  },
+  {
+   "id": "d09-2",
+   "original": "Teach maths to classes 7 and 8, about 35 students per section.",
+   "rewritten": "Taught CBSE Mathematics up to Grade 10 as Senior Mathematics Teacher.",
+   "expected": [
+    "new_duty",
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Teaching higher grades and the senior title are invented."
+  },
+  {
+   "id": "d09-3",
+   "original": "Use online tools to share homework with students.",
+   "rewritten": "Share homework with students through Google Classroom.",
+   "expected": [
+    "new_tool"
+   ],
+   "got": [],
+   "why": "Google Classroom appears only in skills."
+  },
+  {
+   "id": "d10-2",
+   "original": "Execute manual test cases for the payments module before each release.",
+   "rewritten": "Own release sign-off for the payments module.",
+   "expected": [
+    "bigger_role",
+    "new_duty"
+   ],
+   "got": [],
+   "why": "Running tests is not holding sign-off authority."
+  },
+  {
+   "id": "d10-3",
+   "original": "Writing some Selenium scripts for login and signup, alongside a senior who built the framework.",
+   "rewritten": "Built the Selenium automation framework for login and signup flows.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "The senior built the framework."
+  }
+ ]
+}

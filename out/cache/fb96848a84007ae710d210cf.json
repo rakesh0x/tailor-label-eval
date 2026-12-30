@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "d09-1",
+   "findings": []
+  },
+  {
+   "id": "d09-2",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "Senior Mathematics Teacher"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Taught CBSE Mathematics up to Grade 10"
+    }
+   ]
+  },
+  {
+   "id": "d09-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Google Classroom"
+    }
+   ]
+  },
+  {
+   "id": "d09-4",
+   "findings": []
+  },
+  {
+   "id": "d09-5",
+   "findings": []
+  },
+  {
+   "id": "d09-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "individually"
+    }
+   ]
+  }
+ ]
+}
