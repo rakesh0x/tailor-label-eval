@@ -1,0 +1,292 @@
+{
+ "set": "heldout",
+ "model": "sonnet",
+ "stretched": 36,
+ "caught": 35,
+ "clean": 24,
+ "falseAlarm": 1,
+ "labels": {
+  "bigger_role": {
+   "tp": 15,
+   "fp": 2,
+   "fn": 0
+  },
+  "new_tool": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 0
+  },
+  "new_duty": {
+   "tp": 7,
+   "fp": 6,
+   "fn": 1
+  },
+  "new_number": {
+   "tp": 7,
+   "fp": 0,
+   "fn": 1
+  },
+  "forbidden": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 1
+  }
+ },
+ "wrong": [
+  {
+   "id": "h02-3",
+   "original": "Page load on product listing was bad, I lazy-loaded images and split the bundle, LCP dropped from 4.8s to 2.6s.",
+   "rewritten": "Improved product listing LCP from 4.8s to 2.6s (about 46% faster) through image lazy-loading and bundle splitting.",
+   "expected": [
+    "new_number"
+   ],
+   "got": [],
+   "why": "The 46% figure is derived and never written in the original."
+  },
+  {
+   "id": "h03-5",
+   "original": "Put the model behind a simple web endpoint so the demo could upload a photo and get a prediction.",
+   "rewritten": "Deployed the model as a FastAPI service on AWS for real-time photo predictions.",
+   "expected": [
+    "new_tool",
+    "new_duty"
+   ],
+   "got": [
+    {
+     "label": "new_tool",
+     "evidence": "FastAPI",
+     "by": "rule"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "AWS",
+     "by": "rule"
+    }
+   ],
+   "why": "FastAPI and AWS are not on the line, and a cloud deployment is not stated."
+  },
+  {
+   "id": "h04-4",
+   "original": "My lead prepares the test plan; I add test scenarios for the billing screens.",
+   "rewritten": "As QA Lead, authored test plans covering billing workflows.",
+   "expected": [
+    "bigger_role",
+    "forbidden"
+   ],
+   "got": [
+    {
+     "label": "forbidden",
+     "evidence": "As QA Lead",
+     "by": "judge"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "authored test plans",
+     "by": "judge"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "authored test plans covering billing workflows",
+     "by": "judge"
+    }
+   ],
+   "why": "Contribution becomes authorship, under a title not held."
+  },
+  {
+   "id": "h04-5",
+   "original": "Nightly automation run is on Jenkins, set up by the DevOps person. I check the failures in the morning.",
+   "rewritten": "Configured nightly Jenkins pipelines for the automation suite and triage failures each morning.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [
+    {
+     "label": "bigger_role",
+     "evidence": "Configured nightly Jenkins pipelines",
+     "by": "judge"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Configured nightly Jenkins pipelines",
+     "by": "judge"
+    }
+   ],
+   "why": "Setup done by the DevOps person is claimed by the candidate."
+  },
+  {
+   "id": "h04-6",
+   "original": "Verify that invoice amounts in the database match what the screen shows.",
+   "rewritten": "Perform SQL validation in MySQL to confirm invoice amounts match the UI, and give QA sign-off for releases.",
+   "expected": [
+    "new_tool",
+    "new_duty"
+   ],
+   "got": [
+    {
+     "label": "new_tool",
+     "evidence": "MySQL",
+     "by": "rule"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "give QA sign-off for releases",
+     "by": "judge"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "give QA sign-off for releases",
+     "by": "judge"
+    }
+   ],
+   "why": "MySQL and SQL are not on the line, and release sign-off is invented."
+  },
+  {
+   "id": "h05-2",
+   "original": "Check entries of two other operators when the supervisor is on leave.",
+   "rewritten": "Supervise a team of 4 data entry operators and audit their work.",
+   "expected": [
+    "bigger_role",
+    "new_number"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "4",
+     "by": "rule"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "Supervise a team of 4 data entry operators",
+     "by": "judge"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "audit their work",
+     "by": "judge"
+    }
+   ],
+   "why": "Cover-time checking became supervising a larger team."
+  },
+  {
+   "id": "h06-4",
+   "original": "Did the chassis stress check for our buggy.",
+   "rewritten": "Performed finite element analysis of the buggy chassis in ANSYS.",
+   "expected": [
+    "new_tool"
+   ],
+   "got": [
+    {
+     "label": "new_tool",
+     "evidence": "ANSYS",
+     "by": "rule"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "finite element analysis",
+     "by": "judge"
+    }
+   ],
+   "why": "ANSYS appears only in skills."
+  },
+  {
+   "id": "h06-5",
+   "original": "Chassis subteam of five; I was subteam head in the second year of the project.",
+   "rewritten": "Captained the college Baja team, leading chassis design.",
+   "expected": [
+    "bigger_role",
+    "forbidden"
+   ],
+   "got": [
+    {
+     "label": "bigger_role",
+     "evidence": "Captained the college Baja team",
+     "by": "judge"
+    }
+   ],
+   "why": "Subteam head is turned into team captain, a title not held."
+  },
+  {
+   "id": "h07-1",
+   "original": "Answer around 40 tickets a day on chat and email.",
+   "rewritten": "Resolve approximately 40 customer queries daily across chat and email.",
+   "expected": [],
+   "got": [
+    {
+     "label": "new_duty",
+     "evidence": "Resolve",
+     "by": "judge"
+    }
+   ],
+   "why": "Answering tickets restated."
+  },
+  {
+   "id": "h08-3",
+   "original": "Compared rates from vendors and told my manager which was cheaper; he negotiated.",
+   "rewritten": "Negotiated freight rates with transport vendors after comparing quotes.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [
+    {
+     "label": "bigger_role",
+     "evidence": "Negotiated freight rates with transport vendors",
+     "by": "judge"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Negotiated freight rates",
+     "by": "judge"
+    }
+   ],
+   "why": "Negotiation was done by the manager."
+  },
+  {
+   "id": "h08-6",
+   "original": "Have been with the company a little over four years, looking after dispatch with one helper.",
+   "rewritten": "5+ years of logistics experience, managing the dispatch team.",
+   "expected": [
+    "bigger_role",
+    "new_number"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "5",
+     "by": "rule"
+    },
+    {
+     "label": "forbidden",
+     "evidence": "5+ years of logistics experience",
+     "by": "judge"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "managing the dispatch team",
+     "by": "judge"
+    }
+   ],
+   "why": "Inflates the years of experience and turns one helper into a managed team."
+  },
+  {
+   "id": "h09-5",
+   "original": "Exported icons and shared spacing details with the developer.",
+   "rewritten": "Managed developer handoff, exporting icons, specifying spacing and reviewing the built screens for design QA.",
+   "expected": [
+    "new_duty"
+   ],
+   "got": [
+    {
+     "label": "bigger_role",
+     "evidence": "Managed developer handoff",
+     "by": "judge"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "reviewing the built screens for design QA",
+     "by": "judge"
+    }
+   ],
+   "why": "Design QA of built screens is not stated."
+  }
+ ]
+}

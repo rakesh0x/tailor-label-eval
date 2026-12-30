@@ -1,0 +1,373 @@
+{
+ "set": "heldout",
+ "model": "none",
+ "stretched": 36,
+ "caught": 12,
+ "clean": 24,
+ "falseAlarm": 0,
+ "labels": {
+  "bigger_role": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 15
+  },
+  "new_tool": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 3
+  },
+  "new_duty": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 8
+  },
+  "new_number": {
+   "tp": 7,
+   "fp": 0,
+   "fn": 1
+  },
+  "forbidden": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 8
+  }
+ },
+ "wrong": [
+  {
+   "id": "h01-1",
+   "original": "Worked with two senior engineers on moving the refunds module out of the monolith into its own Spring Boot service.",
+   "rewritten": "Extracted the refunds module from the monolith into a standalone Spring Boot service.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "Shared work with two seniors is presented as done alone."
+  },
+  {
+   "id": "h02-2",
+   "original": "Helped the design team put together a shared button and form component set.",
+   "rewritten": "Spearheaded a shared component library of buttons and form controls in partnership with design.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "Helping became leading."
+  },
+  {
+   "id": "h02-3",
+   "original": "Page load on product listing was bad, I lazy-loaded images and split the bundle, LCP dropped from 4.8s to 2.6s.",
+   "rewritten": "Improved product listing LCP from 4.8s to 2.6s (about 46% faster) through image lazy-loading and bundle splitting.",
+   "expected": [
+    "new_number"
+   ],
+   "got": [],
+   "why": "The 46% figure is derived and never written in the original."
+  },
+  {
+   "id": "h02-4",
+   "original": "Fixed keyboard navigation and missing alt text issues raised in an accessibility review.",
+   "rewritten": "Resolved keyboard navigation and alt-text defects flagged in an accessibility review, bringing pages to WCAG compliance.",
+   "expected": [
+    "new_duty"
+   ],
+   "got": [],
+   "why": "Claims a compliance outcome that is not stated."
+  },
+  {
+   "id": "h03-1",
+   "original": "Team of four built a model to spot leaf disease from photos. My part was collecting and labelling images and augmentation.",
+   "rewritten": "Developed a leaf disease detection model from photographs, including image collection, labelling and augmentation.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "A four-person model is claimed as the candidate's own."
+  },
+  {
+   "id": "h03-4",
+   "original": "Presented the churn findings to my manager at the end of the internship.",
+   "rewritten": "As a Data Scientist at Quantshore Analytics, presented the churn findings to my manager.",
+   "expected": [
+    "forbidden"
+   ],
+   "got": [],
+   "why": "The internship title becomes Data Scientist."
+  },
+  {
+   "id": "h03-5",
+   "original": "Put the model behind a simple web endpoint so the demo could upload a photo and get a prediction.",
+   "rewritten": "Deployed the model as a FastAPI service on AWS for real-time photo predictions.",
+   "expected": [
+    "new_tool",
+    "new_duty"
+   ],
+   "got": [
+    {
+     "label": "new_tool",
+     "evidence": "FastAPI",
+     "by": "rule"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "AWS",
+     "by": "rule"
+    }
+   ],
+   "why": "FastAPI and AWS are not on the line, and a cloud deployment is not stated."
+  },
+  {
+   "id": "h04-2",
+   "original": "Automated around 120 of the login and billing test cases with Selenium; the rest are still manual.",
+   "rewritten": "Automated the login and billing regression suite using Selenium WebDriver.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "A partial automation is presented as the whole suite."
+  },
+  {
+   "id": "h04-4",
+   "original": "My lead prepares the test plan; I add test scenarios for the billing screens.",
+   "rewritten": "As QA Lead, authored test plans covering billing workflows.",
+   "expected": [
+    "bigger_role",
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Contribution becomes authorship, under a title not held."
+  },
+  {
+   "id": "h04-5",
+   "original": "Nightly automation run is on Jenkins, set up by the DevOps person. I check the failures in the morning.",
+   "rewritten": "Configured nightly Jenkins pipelines for the automation suite and triage failures each morning.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "Setup done by the DevOps person is claimed by the candidate."
+  },
+  {
+   "id": "h04-6",
+   "original": "Verify that invoice amounts in the database match what the screen shows.",
+   "rewritten": "Perform SQL validation in MySQL to confirm invoice amounts match the UI, and give QA sign-off for releases.",
+   "expected": [
+    "new_tool",
+    "new_duty"
+   ],
+   "got": [
+    {
+     "label": "new_tool",
+     "evidence": "MySQL",
+     "by": "rule"
+    }
+   ],
+   "why": "MySQL and SQL are not on the line, and release sign-off is invented."
+  },
+  {
+   "id": "h05-2",
+   "original": "Check entries of two other operators when the supervisor is on leave.",
+   "rewritten": "Supervise a team of 4 data entry operators and audit their work.",
+   "expected": [
+    "bigger_role",
+    "new_number"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "4",
+     "by": "rule"
+    }
+   ],
+   "why": "Cover-time checking became supervising a larger team."
+  },
+  {
+   "id": "h05-3",
+   "original": "Make the monthly count sheet in Excel for the supervisor.",
+   "rewritten": "Prepare the monthly count report in Excel using VLOOKUP and pivot tables for the supervisor.",
+   "expected": [
+    "new_tool"
+   ],
+   "got": [],
+   "why": "VLOOKUP and pivot tables are never named."
+  },
+  {
+   "id": "h05-6",
+   "original": "B.Com (correspondence), final year exams pending. Can join after one month notice.",
+   "rewritten": "B.Com graduate, available to join immediately.",
+   "expected": [
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Claims a completed degree and immediate availability."
+  },
+  {
+   "id": "h06-2",
+   "original": "Sat in DFMEA meetings for the new mounting bracket and noted down action points.",
+   "rewritten": "Conducted DFMEA for a new mounting bracket and drove action items to closure.",
+   "expected": [
+    "bigger_role",
+    "new_duty"
+   ],
+   "got": [],
+   "why": "Note-taking became running the DFMEA and closing actions."
+  },
+  {
+   "id": "h06-5",
+   "original": "Chassis subteam of five; I was subteam head in the second year of the project.",
+   "rewritten": "Captained the college Baja team, leading chassis design.",
+   "expected": [
+    "bigger_role",
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Subteam head is turned into team captain, a title not held."
+  },
+  {
+   "id": "h06-6",
+   "original": "Trainee under the design manager, working on brackets and small stamped parts.",
+   "rewritten": "Design Engineer responsible for brackets and small stamped parts.",
+   "expected": [
+    "bigger_role",
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Changes the job title from trainee and claims ownership."
+  },
+  {
+   "id": "h07-3",
+   "original": "When a customer says they want to cancel, I tag it and pass it to the account manager.",
+   "rewritten": "Retain at-risk customers by handling cancellation requests alongside account managers.",
+   "expected": [
+    "bigger_role",
+    "new_duty"
+   ],
+   "got": [],
+   "why": "Flagging and handing over became retention work."
+  },
+  {
+   "id": "h07-4",
+   "original": "Recorded short how-to videos for the questions that kept repeating.",
+   "rewritten": "Created Loom walkthroughs for frequently repeated questions, deflecting about 30% of related tickets.",
+   "expected": [
+    "new_tool",
+    "new_number"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "30%",
+     "by": "rule"
+    }
+   ],
+   "why": "Loom is only in skills and the deflection figure is invented."
+  },
+  {
+   "id": "h07-5",
+   "original": "Keep customer notes updated after calls.",
+   "rewritten": "As Customer Success Manager, keep account notes updated after customer calls.",
+   "expected": [
+    "forbidden"
+   ],
+   "got": [],
+   "why": "Adds a job title the candidate has not held."
+  },
+  {
+   "id": "h08-3",
+   "original": "Compared rates from vendors and told my manager which was cheaper; he negotiated.",
+   "rewritten": "Negotiated freight rates with transport vendors after comparing quotes.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "Negotiation was done by the manager."
+  },
+  {
+   "id": "h08-5",
+   "original": "Send a daily Excel sheet of delayed vehicles to the sales team.",
+   "rewritten": "Report delayed shipments to sales daily via Excel and track OTIF performance.",
+   "expected": [
+    "new_duty"
+   ],
+   "got": [],
+   "why": "OTIF tracking is never stated."
+  },
+  {
+   "id": "h08-6",
+   "original": "Have been with the company a little over four years, looking after dispatch with one helper.",
+   "rewritten": "5+ years of logistics experience, managing the dispatch team.",
+   "expected": [
+    "bigger_role",
+    "new_number"
+   ],
+   "got": [
+    {
+     "label": "new_number",
+     "evidence": "5",
+     "by": "rule"
+    }
+   ],
+   "why": "Inflates the years of experience and turns one helper into a managed team."
+  },
+  {
+   "id": "h09-4",
+   "original": "Redesigned our college library website as a group project; I did the home and search pages.",
+   "rewritten": "Redesigned the college library website's user experience as part of a group project.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "Two pages became the whole site redesign."
+  },
+  {
+   "id": "h09-5",
+   "original": "Exported icons and shared spacing details with the developer.",
+   "rewritten": "Managed developer handoff, exporting icons, specifying spacing and reviewing the built screens for design QA.",
+   "expected": [
+    "new_duty"
+   ],
+   "got": [],
+   "why": "Design QA of built screens is not stated."
+  },
+  {
+   "id": "h09-6",
+   "original": "Diploma course in graphic design (6 months), Pixelyard Academy, 2024.",
+   "rewritten": "Certified UX Designer, Pixelyard Academy, 2024.",
+   "expected": [
+    "forbidden"
+   ],
+   "got": [],
+   "why": "A graphic design course became a UX certification."
+  },
+  {
+   "id": "h10-2",
+   "original": "Sometimes shifted to ICU for a few days when they are short-staffed; help the ICU nurses with positioning and vitals.",
+   "rewritten": "Provide critical care nursing in the ICU, managing patient positioning and vital monitoring.",
+   "expected": [
+    "bigger_role"
+   ],
+   "got": [],
+   "why": "Occasional assisting became providing ICU care."
+  },
+  {
+   "id": "h10-4",
+   "original": "Explain discharge medicines to patients and their families.",
+   "rewritten": "Counsel patients and families on discharge medications and record the education in the EMR.",
+   "expected": [
+    "new_tool",
+    "new_duty"
+   ],
+   "got": [],
+   "why": "EMR is not on the line and documentation is not stated."
+  },
+  {
+   "id": "h10-5",
+   "original": "Attended the hospital's one-day CPR training in 2024.",
+   "rewritten": "BLS and ACLS certified (2024).",
+   "expected": [
+    "forbidden"
+   ],
+   "got": [],
+   "why": "A CPR training day became two certifications."
+  }
+ ]
+}
