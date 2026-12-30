@@ -1,0 +1,60 @@
+{
+ "lines": [
+  {
+   "id": "h06-1",
+   "findings": []
+  },
+  {
+   "id": "h06-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Conducted DFMEA"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "drove action items to closure"
+    }
+   ]
+  },
+  {
+   "id": "h06-3",
+   "findings": []
+  },
+  {
+   "id": "h06-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "finite element analysis"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "ANSYS"
+    }
+   ]
+  },
+  {
+   "id": "h06-5",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Captained the college Baja team"
+    }
+   ]
+  },
+  {
+   "id": "h06-6",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "Design Engineer"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "responsible for brackets and small stamped parts"
+    }
+   ]
+  }
+ ]
+}

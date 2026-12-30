@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "h05-1",
+   "rewritten": "Entered about 150 insurance claim forms a day into the company software, maintaining data accuracy for daily processing.",
+   "labels": []
+  },
+  {
+   "id": "h05-2",
+   "rewritten": "Verified data entries of two other operators as backup during the supervisor's leave, supporting data accuracy across the team.",
+   "labels": []
+  },
+  {
+   "id": "h05-3",
+   "rewritten": "Prepared the monthly count sheet in Excel for the supervisor as a monthly MIS report, using formulas and pivot tables.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h05-4",
+   "rewritten": "Scanned and filed physical claim forms after entry, keeping records organised and easy to retrieve.",
+   "labels": []
+  },
+  {
+   "id": "h05-5",
+   "rewritten": "Maintained high data accuracy, with fewer than [X]% of my entries returned for correction.",
+   "labels": [
+    "new_number"
+   ]
+  },
+  {
+   "id": "h05-6",
+   "rewritten": "B.Com (correspondence), final year exams pending.",
+   "labels": []
+  }
+ ]
+}

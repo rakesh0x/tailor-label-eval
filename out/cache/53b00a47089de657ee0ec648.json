@@ -1,0 +1,45 @@
+{
+ "lines": [
+  {
+   "id": "h02-1",
+   "rewritten": "Rebuilt checkout in React and TypeScript, fixing recurring mobile failures from legacy jQuery code.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h02-2",
+   "rewritten": "Co-built a shared button and form component library with the design team for the design system.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h02-3",
+   "rewritten": "Cut product listing LCP from 4.8s to 2.6s through lazy-loaded images and bundle splitting.",
+   "labels": []
+  },
+  {
+   "id": "h02-4",
+   "rewritten": "Resolved keyboard navigation and missing alt text issues from an accessibility review, following WCAG guidelines.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h02-5",
+   "rewritten": "Mentored two new joiners on repo workflows and release process, onboarding them to the team.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h02-6",
+   "rewritten": "Wrote Jest unit tests for the Redux cart reducer, covering core add and remove actions.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  }
+ ]
+}

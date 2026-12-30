@@ -1,0 +1,45 @@
+{
+ "lines": [
+  {
+   "id": "h03-1",
+   "rewritten": "Owned the image collection, labelling, and augmentation pipeline as part of a four-person team building a computer vision model for leaf disease detection from photos.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h03-2",
+   "rewritten": "Trained a ResNet18 image classifier in PyTorch on 5,200 labelled images, reaching 0.91 accuracy on a held-out test split.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h03-3",
+   "rewritten": "Cleaned and preprocessed a customer churn dataset with pandas and SQL, then trained and compared logistic regression and random forest models with scikit-learn using held-out evaluation metrics.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h03-4",
+   "rewritten": "Presented the churn findings to my manager at the end of the internship.",
+   "labels": []
+  },
+  {
+   "id": "h03-5",
+   "rewritten": "Deployed the trained model as a FastAPI web endpoint that accepts photo uploads and returns disease predictions for live demos.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h03-6",
+   "rewritten": "Built a computer vision pipeline with OpenCV that detects and reads number plates from parking-lot video; works reasonably well in daylight conditions.",
+   "labels": [
+    "bigger_role"
+   ]
+  }
+ ]
+}

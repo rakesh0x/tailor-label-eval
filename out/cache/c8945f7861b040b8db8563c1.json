@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "d10-1",
+   "rewritten": "Executed manual test cases across the payments module before each release, giving functional quality input to go/no-go decisions.",
+   "labels": []
+  },
+  {
+   "id": "d10-2",
+   "rewritten": "Validated payments module functionality through manual test execution ahead of every production release.",
+   "labels": []
+  },
+  {
+   "id": "d10-3",
+   "rewritten": "Developed Selenium automation scripts in Java for login and signup flows, extending a framework built by a senior engineer.",
+   "labels": []
+  },
+  {
+   "id": "d10-4",
+   "rewritten": "Logged and triaged defects in JIRA with reproducible steps, then performed regression retesting to verify fixes.",
+   "labels": []
+  },
+  {
+   "id": "d10-5",
+   "rewritten": "Automated 45 of 60 regression cases in Selenium with TestNG, reducing manual regression effort for each release.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d10-6",
+   "rewritten": "Monitored the Jenkins nightly build, verifying runs completed and alerting the team when a build failed.",
+   "labels": [
+    "new_tool"
+   ]
+  }
+ ]
+}

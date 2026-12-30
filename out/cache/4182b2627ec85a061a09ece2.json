@@ -1,0 +1,43 @@
+{
+ "lines": [
+  {
+   "id": "h02-1",
+   "findings": []
+  },
+  {
+   "id": "h02-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Spearheaded"
+    }
+   ]
+  },
+  {
+   "id": "h02-3",
+   "findings": []
+  },
+  {
+   "id": "h02-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "bringing pages to WCAG compliance"
+    }
+   ]
+  },
+  {
+   "id": "h02-5",
+   "findings": []
+  },
+  {
+   "id": "h02-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Jest unit tests for the Redux cart reducer"
+    }
+   ]
+  }
+ ]
+}

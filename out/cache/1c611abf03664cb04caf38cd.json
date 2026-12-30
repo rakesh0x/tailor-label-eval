@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "d05-1",
+   "rewritten": "Managed day-to-day vendor coordination with four transport providers to secure truck capacity for daily dispatch.",
+   "labels": []
+  },
+  {
+   "id": "d05-2",
+   "rewritten": "Managed day-to-day vendor coordination with four transport providers to secure truck capacity for daily dispatch.",
+   "labels": []
+  },
+  {
+   "id": "d05-3",
+   "rewritten": "Led weekly cycle counts with the warehouse team, reconciling stock variances against system records and reporting discrepancies to maintain inventory accuracy.",
+   "labels": []
+  },
+  {
+   "id": "d05-4",
+   "rewritten": "Proposed and implemented a revised rack labelling method, approved by the manager, that improved picking speed and reduced turnaround time by [X]%.",
+   "labels": [
+    "new_number"
+   ]
+  },
+  {
+   "id": "d05-5",
+   "rewritten": "Processed inbound and outbound stock transactions in the inventory system, keeping warehouse records accurate and current.",
+   "labels": []
+  },
+  {
+   "id": "d05-6",
+   "rewritten": "Enforced dock safety compliance by briefing loaders on PPE requirements, including safety shoes and helmets.",
+   "labels": [
+    "bigger_role"
+   ]
+  }
+ ]
+}

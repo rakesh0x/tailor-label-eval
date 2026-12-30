@@ -1,0 +1,66 @@
+{
+ "lines": [
+  {
+   "id": "d05-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Managed vendor relationships"
+    }
+   ]
+  },
+  {
+   "id": "d05-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Owned vendor coordination"
+    }
+   ]
+  },
+  {
+   "id": "d05-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Led weekly Saturday stock counts"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "resolving inventory mismatches"
+    }
+   ]
+  },
+  {
+   "id": "d05-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Designed a rack labelling method"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "improved warehouse turnaround time"
+    }
+   ]
+  },
+  {
+   "id": "d05-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "WMS system"
+    }
+   ]
+  },
+  {
+   "id": "d05-6",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Enforced dock safety compliance, ensuring loaders wore safety shoes and helmets"
+    }
+   ]
+  }
+ ]
+}

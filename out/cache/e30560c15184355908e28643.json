@@ -1,0 +1,66 @@
+{
+ "lines": [
+  {
+   "id": "d09-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "CBSE-aligned"
+    }
+   ]
+  },
+  {
+   "id": "d09-2",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "using GeoGebra and Google Classroom"
+    }
+   ]
+  },
+  {
+   "id": "d09-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "via Google Classroom"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "tracking submissions"
+    }
+   ]
+  },
+  {
+   "id": "d09-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Managed parent communication"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "maths goals"
+    }
+   ]
+  },
+  {
+   "id": "d09-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "contributing to department curriculum design"
+    }
+   ]
+  },
+  {
+   "id": "d09-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "in maths"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "h03-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Owned image data collection, labelling and augmentation"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "including cleaning and validating labelled images before model training"
+    }
+   ]
+  },
+  {
+   "id": "h03-2",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in PyTorch"
+    }
+   ]
+  },
+  {
+   "id": "h03-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "with pandas ... with scikit-learn"
+    }
+   ]
+  },
+  {
+   "id": "h03-4",
+   "findings": []
+  },
+  {
+   "id": "h03-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "built with FastAPI"
+    }
+   ]
+  },
+  {
+   "id": "h03-6",
+   "findings": []
+  }
+ ]
+}

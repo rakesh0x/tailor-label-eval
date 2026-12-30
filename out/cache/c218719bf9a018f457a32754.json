@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "id": "h04-1",
+   "rewritten": "Executed regression test cases before every release, logged defects in JIRA, and tracked them through to closure, providing quality input to release sign-off.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h04-2",
+   "rewritten": "Built and maintained around 120 Selenium automation tests in Java and TestNG covering login and billing flows; remaining cases are executed manually.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h04-3",
+   "rewritten": "Performed API testing in Postman on each build handed over from development, verifying endpoint responses.",
+   "labels": []
+  },
+  {
+   "id": "h04-4",
+   "rewritten": "Contributed billing-screen test scenarios to the team's test plan, which the lead QA prepares.",
+   "labels": []
+  },
+  {
+   "id": "h04-5",
+   "rewritten": "Monitored the nightly Selenium regression run on Jenkins CI each morning, triaging failures and logging defects in JIRA.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h04-6",
+   "rewritten": "Validated billing data by running SQL queries against MySQL to confirm invoice amounts match what the UI displays.",
+   "labels": [
+    "new_tool"
+   ]
+  }
+ ]
+}

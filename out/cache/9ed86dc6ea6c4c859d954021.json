@@ -1,0 +1,37 @@
+{
+ "lines": [
+  {
+   "id": "h09-1",
+   "findings": []
+  },
+  {
+   "id": "h09-2",
+   "findings": []
+  },
+  {
+   "id": "h09-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "revising the booking flow"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "revising the booking flow"
+    }
+   ]
+  },
+  {
+   "id": "h09-4",
+   "findings": []
+  },
+  {
+   "id": "h09-5",
+   "findings": []
+  },
+  {
+   "id": "h09-6",
+   "findings": []
+  }
+ ]
+}

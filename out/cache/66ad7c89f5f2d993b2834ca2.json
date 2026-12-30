@@ -1,0 +1,66 @@
+{
+ "lines": [
+  {
+   "id": "h06-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "and 3D CAD models ... with GD&T callouts applied to the drawings"
+    }
+   ]
+  },
+  {
+   "id": "h06-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "recording potential failure modes and agreeing action items with the team"
+    }
+   ]
+  },
+  {
+   "id": "h06-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Led root cause analysis ... introduced a dry storage cabinet"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "introduced a dry storage cabinet with the supplier"
+    }
+   ]
+  },
+  {
+   "id": "h06-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in ANSYS"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Ran FEA stress analysis ... to verify structural load cases and design margins"
+    }
+   ]
+  },
+  {
+   "id": "h06-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "coordinating design reviews and deliverables"
+    }
+   ]
+  },
+  {
+   "id": "h06-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "supporting 3D CAD design"
+    }
+   ]
+  }
+ ]
+}

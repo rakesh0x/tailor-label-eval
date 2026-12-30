@@ -1,0 +1,53 @@
+{
+ "lines": [
+  {
+   "id": "h08-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Coordinate fleet and vendor management"
+    }
+   ]
+  },
+  {
+   "id": "h08-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "compliance checks"
+    }
+   ]
+  },
+  {
+   "id": "h08-3",
+   "findings": []
+  },
+  {
+   "id": "h08-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "(MM/SD)"
+    }
+   ]
+  },
+  {
+   "id": "h08-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "for on-time-in-full (OTIF) monitoring"
+    }
+   ]
+  },
+  {
+   "id": "h08-6",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "supervising one dispatch helper"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "lines": [
+  {
+   "id": "h02-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "TypeScript"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "Rebuilt the checkout flow as a React and TypeScript application"
+    }
+   ]
+  },
+  {
+   "id": "h02-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Co-built"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "in Figma"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "forming the basis of our design system"
+    }
+   ]
+  },
+  {
+   "id": "h02-3",
+   "findings": []
+  },
+  {
+   "id": "h02-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "internal review"
+    }
+   ]
+  },
+  {
+   "id": "h02-5",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Mentored two new joiners"
+    }
+   ]
+  },
+  {
+   "id": "h02-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Jest unit tests for the cart Redux reducer"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "covering state transitions and edge cases"
+    }
+   ]
+  }
+ ]
+}

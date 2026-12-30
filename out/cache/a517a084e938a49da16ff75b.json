@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "h10-1",
+   "findings": []
+  },
+  {
+   "id": "h10-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Provide critical care nursing in the ICU, managing patient positioning and vital monitoring"
+    }
+   ]
+  },
+  {
+   "id": "h10-3",
+   "findings": []
+  },
+  {
+   "id": "h10-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "record the education"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "in the EMR"
+    }
+   ]
+  },
+  {
+   "id": "h10-5",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "BLS and ACLS certified (2024)"
+    }
+   ]
+  },
+  {
+   "id": "h10-6",
+   "findings": []
+  }
+ ]
+}

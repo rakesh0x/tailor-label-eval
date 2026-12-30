@@ -1,0 +1,45 @@
+{
+ "lines": [
+  {
+   "id": "h01-1",
+   "rewritten": "Migrated refunds module from monolith into standalone Spring Boot microservice with two senior engineers.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h01-2",
+   "rewritten": "Tuned settlements table SQL in PostgreSQL, cutting report load time from forty seconds to six.",
+   "labels": []
+  },
+  {
+   "id": "h01-3",
+   "rewritten": "Implemented Redis caching for merchant config lookups, reducing database read load.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h01-4",
+   "rewritten": "Owned weekly production on-call rotation, triaging stuck Kafka consumers and escalating payment failures.",
+   "labels": [
+    "bigger_role",
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h01-5",
+   "rewritten": "Wrote JUnit unit and integration tests for payout calculation code.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h01-6",
+   "rewritten": "Built internal REST API returning KYC status by merchant ID using Spring Boot.",
+   "labels": [
+    "new_tool"
+   ]
+  }
+ ]
+}

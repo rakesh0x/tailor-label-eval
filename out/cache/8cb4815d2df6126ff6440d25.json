@@ -1,0 +1,40 @@
+{
+ "lines": [
+  {
+   "id": "h01-1",
+   "rewritten": "Contributed to decomposing the refunds module out of a monolith into a standalone Spring Boot service, working alongside two senior engineers on the service boundaries.",
+   "labels": []
+  },
+  {
+   "id": "h01-2",
+   "rewritten": "Performed SQL tuning on the settlements table in PostgreSQL, cutting report load time from 40 seconds to 6.",
+   "labels": []
+  },
+  {
+   "id": "h01-3",
+   "rewritten": "Implemented caching for merchant configuration lookups with Redis, reducing database round-trips on the read path.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h01-4",
+   "rewritten": "Served on the weekly production on-call rotation: triaged and restarted stuck Kafka consumers and escalated payment failures to the platform team.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h01-5",
+   "rewritten": "Wrote JUnit unit tests for payout calculation logic and contributed integration tests for the payments flow.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h01-6",
+   "rewritten": "Designed and built a small internal API that returns KYC status for a merchant ID.",
+   "labels": []
+  }
+ ]
+}

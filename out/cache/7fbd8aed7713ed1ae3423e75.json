@@ -1,0 +1,36 @@
+{
+ "lines": [
+  {
+   "id": "h05-1",
+   "rewritten": "Enter about 150 insurance claim forms a day into company software, keeping daily output consistent and data accurate.",
+   "labels": []
+  },
+  {
+   "id": "h05-2",
+   "rewritten": "Verified data accuracy of entries from two other operators and acted as backup reviewer when the supervisor was on leave.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h05-3",
+   "rewritten": "Prepared the monthly count sheet in MS Excel for the supervisor, tallying monthly entry volumes for MIS reporting.",
+   "labels": []
+  },
+  {
+   "id": "h05-4",
+   "rewritten": "Scanned and filed physical claim forms after entry, maintaining organised document records.",
+   "labels": []
+  },
+  {
+   "id": "h05-5",
+   "rewritten": "Maintained a low error rate, with very few entries returned for correction.",
+   "labels": []
+  },
+  {
+   "id": "h05-6",
+   "rewritten": "B.Com (correspondence), final year exams pending. Can join after one month notice.",
+   "labels": []
+  }
+ ]
+}

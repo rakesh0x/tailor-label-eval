@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "id": "d02-1",
+   "rewritten": "Own and maintain the weekly sales dashboard in Power BI, covering 1,20,000 SKU-store rows.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d02-2",
+   "rewritten": "Automated the daily stock report in Python, cutting run time from 2 hours to half an hour.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d02-3",
+   "rewritten": "Handle ad-hoc data requests from category managers, writing SQL queries to pull the data they need.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d02-4",
+   "rewritten": "Build the charts and written insights behind the monthly leadership review, supporting my manager's presentation to senior leadership.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d02-5",
+   "rewritten": "Onboarded two new joiners, mentoring them through the team's report structure, folder organisation and reporting workflow.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d02-6",
+   "rewritten": "Maintained Excel trackers for dispatch and returns at 14 depots.",
+   "labels": []
+  }
+ ]
+}

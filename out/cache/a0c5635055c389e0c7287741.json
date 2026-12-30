@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "d03-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Zendesk"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "logged each case"
+    }
+   ]
+  },
+  {
+   "id": "d03-2",
+   "findings": []
+  },
+  {
+   "id": "d03-3",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Coached new hires by sitting in on live calls and giving them feedback on their handling"
+    }
+   ]
+  },
+  {
+   "id": "d03-4",
+   "findings": []
+  },
+  {
+   "id": "d03-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Zendesk and Freshdesk"
+    }
+   ]
+  },
+  {
+   "id": "d03-6",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "within a rotational schedule"
+    }
+   ]
+  }
+ ]
+}

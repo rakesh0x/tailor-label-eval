@@ -1,0 +1,33 @@
+{
+ "lines": [
+  {
+   "id": "h05-1",
+   "findings": []
+  },
+  {
+   "id": "h05-2",
+   "findings": []
+  },
+  {
+   "id": "h05-3",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "and MIS reports"
+    }
+   ]
+  },
+  {
+   "id": "h05-4",
+   "findings": []
+  },
+  {
+   "id": "h05-5",
+   "findings": []
+  },
+  {
+   "id": "h05-6",
+   "findings": []
+  }
+ ]
+}

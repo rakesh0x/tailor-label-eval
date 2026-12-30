@@ -1,0 +1,36 @@
+{
+ "lines": [
+  {
+   "id": "h07-1",
+   "rewritten": "Handled around 40 customer tickets a day across chat and email, keeping a high-volume support queue moving.",
+   "labels": []
+  },
+  {
+   "id": "h07-2",
+   "rewritten": "Ran first-setup onboarding calls for new small-business customers, following a standard onboarding checklist built by the CSM team.",
+   "labels": []
+  },
+  {
+   "id": "h07-3",
+   "rewritten": "Tagged cancellation requests as churn risks and handed them to account managers for retention follow-up.",
+   "labels": []
+  },
+  {
+   "id": "h07-4",
+   "rewritten": "Created short how-to videos in Loom for recurring customer questions to help customers self-serve and reduce repeat tickets.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h07-5",
+   "rewritten": "Maintained accurate customer account notes in the CRM after every call to support CRM hygiene.",
+   "labels": []
+  },
+  {
+   "id": "h07-6",
+   "rewritten": "Recognised as Employee of the Quarter in Q2 2024 for customer satisfaction (CSAT).",
+   "labels": []
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "id": "h06-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "3D CAD models and GD&T drawings"
+    }
+   ]
+  },
+  {
+   "id": "h06-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "tracked DFMEA action points"
+    }
+   ]
+  },
+  {
+   "id": "h06-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "introduced dry storage"
+    }
+   ]
+  },
+  {
+   "id": "h06-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "FEA stress analysis"
+    }
+   ]
+  },
+  {
+   "id": "h06-5",
+   "findings": []
+  },
+  {
+   "id": "h06-6",
+   "findings": []
+  }
+ ]
+}

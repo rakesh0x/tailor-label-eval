@@ -1,0 +1,61 @@
+{
+ "lines": [
+  {
+   "id": "d05-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Managed vendor coordination"
+    }
+   ]
+  },
+  {
+   "id": "d05-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Managed vendor coordination"
+    }
+   ]
+  },
+  {
+   "id": "d05-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Led weekly Saturday stock counts"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "reconciling"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "in WMS"
+    }
+   ]
+  },
+  {
+   "id": "d05-4",
+   "findings": []
+  },
+  {
+   "id": "d05-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "WMS/SAP"
+    }
+   ]
+  },
+  {
+   "id": "d05-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Enforced dock safety compliance"
+    }
+   ]
+  }
+ ]
+}

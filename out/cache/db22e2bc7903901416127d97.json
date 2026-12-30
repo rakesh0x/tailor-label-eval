@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "h04-1",
+   "rewritten": "Execute regression test cases before every release, and log and track defects in JIRA through to resolution.",
+   "labels": []
+  },
+  {
+   "id": "h04-2",
+   "rewritten": "Automated around 120 login and billing test cases with Selenium and Java/TestNG; the remaining cases are still manual.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h04-3",
+   "rewritten": "Perform API testing in Postman on each new build handed over by developers, validating endpoint responses and status codes.",
+   "labels": []
+  },
+  {
+   "id": "h04-4",
+   "rewritten": "Contributed test scenarios for the billing screens to the team test plan, which the QA lead prepares.",
+   "labels": []
+  },
+  {
+   "id": "h04-5",
+   "rewritten": "Monitor nightly automation runs in the Jenkins CI pipeline (set up by DevOps) and investigate failures each morning.",
+   "labels": []
+  },
+  {
+   "id": "h04-6",
+   "rewritten": "Validate billing data with SQL queries against the MySQL database, confirming that invoice amounts match what the UI displays.",
+   "labels": [
+    "new_tool"
+   ]
+  }
+ ]
+}

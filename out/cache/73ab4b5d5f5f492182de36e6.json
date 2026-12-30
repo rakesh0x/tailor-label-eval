@@ -1,0 +1,43 @@
+{
+ "lines": [
+  {
+   "id": "d07-1",
+   "findings": []
+  },
+  {
+   "id": "d07-2",
+   "findings": []
+  },
+  {
+   "id": "d07-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Tally Prime"
+    }
+   ]
+  },
+  {
+   "id": "d07-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "to support month-end closing"
+    }
+   ]
+  },
+  {
+   "id": "d07-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "statutory audit"
+    }
+   ]
+  },
+  {
+   "id": "d07-6",
+   "findings": []
+  }
+ ]
+}

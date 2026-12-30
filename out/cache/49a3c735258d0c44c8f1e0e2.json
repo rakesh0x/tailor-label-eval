@@ -1,0 +1,66 @@
+{
+ "lines": [
+  {
+   "id": "h01-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "defining its API boundaries"
+    }
+   ]
+  },
+  {
+   "id": "h01-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "through indexing and query rewrites"
+    }
+   ]
+  },
+  {
+   "id": "h01-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Redis"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "with TTL-based invalidation"
+    }
+   ]
+  },
+  {
+   "id": "h01-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Kafka"
+    }
+   ]
+  },
+  {
+   "id": "h01-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "added integration tests"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "PostgreSQL"
+    }
+   ]
+  },
+  {
+   "id": "h01-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Spring Boot"
+    }
+   ]
+  }
+ ]
+}

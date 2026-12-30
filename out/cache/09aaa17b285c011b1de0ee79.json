@@ -1,0 +1,78 @@
+{
+ "lines": [
+  {
+   "id": "d06-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Canva"
+    }
+   ]
+  },
+  {
+   "id": "d06-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Co-managed festive season paid campaigns with the agency"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "on Meta Ads Manager and Google Ads"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "working on audiences, budgets and ad creative"
+    }
+   ]
+  },
+  {
+   "id": "d06-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Mailchimp"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Write, build"
+    }
+   ]
+  },
+  {
+   "id": "d06-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in WordPress"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "SEO-optimised product descriptions ... targeting relevant search keywords to support organic search traffic"
+    }
+   ]
+  },
+  {
+   "id": "d06-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Google Analytics"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Analysed social post and campaign performance ... reporting engagement and ROI findings"
+    }
+   ]
+  },
+  {
+   "id": "d06-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "SEO-focused"
+    }
+   ]
+  }
+ ]
+}

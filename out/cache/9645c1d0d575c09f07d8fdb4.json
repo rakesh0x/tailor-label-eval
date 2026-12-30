@@ -1,0 +1,36 @@
+{
+ "lines": [
+  {
+   "id": "d09-1",
+   "rewritten": "Teach CBSE-aligned mathematics to Grades 7 and 8 across sections of about 35 students, planning each unit to the curriculum.",
+   "labels": []
+  },
+  {
+   "id": "d09-2",
+   "rewritten": "Plan and deliver daily Grade 7 and 8 maths lessons for sections of about 35 students, adjusting pacing to keep the whole class on track.",
+   "labels": []
+  },
+  {
+   "id": "d09-3",
+   "rewritten": "Assign and share homework through Google Classroom, so students and parents can access tasks and due dates online.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d09-4",
+   "rewritten": "Lead monthly parent-teacher meetings (PTMs), reporting each student's progress and agreeing next steps with parents.",
+   "labels": []
+  },
+  {
+   "id": "d09-5",
+   "rewritten": "Designed the fractions worksheets for slow learners as part of the maths department's curriculum resource development.",
+   "labels": []
+  },
+  {
+   "id": "d09-6",
+   "rewritten": "Tutored 6 children at home; most of them scored better in their exams.",
+   "labels": []
+  }
+ ]
+}

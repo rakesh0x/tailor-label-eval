@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "h02-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "TypeScript"
+    }
+   ]
+  },
+  {
+   "id": "h02-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Co-built a shared design system"
+    }
+   ]
+  },
+  {
+   "id": "h02-3",
+   "findings": []
+  },
+  {
+   "id": "h02-4",
+   "findings": []
+  },
+  {
+   "id": "h02-5",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Mentored"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "getting them productive in the frontend codebase"
+    }
+   ]
+  },
+  {
+   "id": "h02-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Jest unit tests for the cart Redux reducer"
+    }
+   ]
+  }
+ ]
+}

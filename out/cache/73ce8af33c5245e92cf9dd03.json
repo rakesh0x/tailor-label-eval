@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "h04-1",
+   "rewritten": "Executed regression test cases before every release and tracked defects in JIRA.",
+   "labels": []
+  },
+  {
+   "id": "h04-2",
+   "rewritten": "Automated around 120 login and billing test cases with Selenium and TestNG.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h04-3",
+   "rewritten": "Performed API testing in Postman on every build handed over by developers.",
+   "labels": []
+  },
+  {
+   "id": "h04-4",
+   "rewritten": "Wrote test scenarios for billing screens as input to the lead's test plan.",
+   "labels": []
+  },
+  {
+   "id": "h04-5",
+   "rewritten": "Monitored nightly Jenkins CI automation runs and reviewed failures each morning.",
+   "labels": []
+  },
+  {
+   "id": "h04-6",
+   "rewritten": "Validated invoice amounts with SQL queries in MySQL to match on-screen values.",
+   "labels": [
+    "new_tool"
+   ]
+  }
+ ]
+}

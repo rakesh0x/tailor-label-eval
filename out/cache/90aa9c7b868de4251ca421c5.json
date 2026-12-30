@@ -1,0 +1,33 @@
+{
+ "lines": [
+  {
+   "id": "h07-1",
+   "findings": []
+  },
+  {
+   "id": "h07-2",
+   "findings": []
+  },
+  {
+   "id": "h07-3",
+   "findings": []
+  },
+  {
+   "id": "h07-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Loom"
+    }
+   ]
+  },
+  {
+   "id": "h07-5",
+   "findings": []
+  },
+  {
+   "id": "h07-6",
+   "findings": []
+  }
+ ]
+}

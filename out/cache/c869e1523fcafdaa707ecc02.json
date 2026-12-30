@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "d03-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "resolving order status and delivery issues to first contact"
+    }
+   ]
+  },
+  {
+   "id": "d03-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "so they can be resolved within SLA"
+    }
+   ]
+  },
+  {
+   "id": "d03-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Coach new agents"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "sitting in on their live calls and giving feedback on call handling and escalation"
+    }
+   ]
+  },
+  {
+   "id": "d03-4",
+   "findings": []
+  },
+  {
+   "id": "d03-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Zendesk"
+    }
+   ]
+  },
+  {
+   "id": "d03-6",
+   "findings": []
+  }
+ ]
+}

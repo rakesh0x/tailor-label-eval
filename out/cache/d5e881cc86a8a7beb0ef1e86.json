@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "d04-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Cold-called ... feeding qualified pipeline"
+    }
+   ]
+  },
+  {
+   "id": "d04-2",
+   "findings": []
+  },
+  {
+   "id": "d04-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Salesforce"
+    }
+   ]
+  },
+  {
+   "id": "d04-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Co-closed a bulk deal"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "contributing to institutional negotiations"
+    }
+   ]
+  },
+  {
+   "id": "d04-5",
+   "findings": []
+  },
+  {
+   "id": "d04-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Prospected retail shops"
+    }
+   ]
+  }
+ ]
+}

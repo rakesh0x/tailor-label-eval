@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "h01-1",
+   "findings": []
+  },
+  {
+   "id": "h01-2",
+   "findings": []
+  },
+  {
+   "id": "h01-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Redis"
+    }
+   ]
+  },
+  {
+   "id": "h01-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Owned weekly production on-call rotation"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "Kafka"
+    }
+   ]
+  },
+  {
+   "id": "h01-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "integration tests"
+    }
+   ]
+  },
+  {
+   "id": "h01-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Spring Boot"
+    }
+   ]
+  }
+ ]
+}

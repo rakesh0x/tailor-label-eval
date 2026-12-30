@@ -1,0 +1,65 @@
+{
+ "lines": [
+  {
+   "id": "h07-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Zendesk"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Resolved ... keeping response quality high"
+    }
+   ]
+  },
+  {
+   "id": "h07-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "to get customers to value quickly"
+    }
+   ]
+  },
+  {
+   "id": "h07-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in HubSpot"
+    }
+   ]
+  },
+  {
+   "id": "h07-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Loom"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "support self-serve adoption"
+    }
+   ]
+  },
+  {
+   "id": "h07-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in HubSpot"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "for account handoffs"
+    }
+   ]
+  },
+  {
+   "id": "h07-6",
+   "findings": []
+  }
+ ]
+}

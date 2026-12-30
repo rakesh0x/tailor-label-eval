@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "id": "h01-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "on the service boundaries"
+    }
+   ]
+  },
+  {
+   "id": "h01-2",
+   "findings": []
+  },
+  {
+   "id": "h01-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "with Redis"
+    }
+   ]
+  },
+  {
+   "id": "h01-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Kafka consumers"
+    }
+   ]
+  },
+  {
+   "id": "h01-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "contributed integration tests for the payments flow"
+    }
+   ]
+  },
+  {
+   "id": "h01-6",
+   "findings": []
+  }
+ ]
+}

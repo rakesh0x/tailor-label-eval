@@ -1,0 +1,57 @@
+{
+ "lines": [
+  {
+   "id": "d01-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "owning the book issue and return features"
+    }
+   ]
+  },
+  {
+   "id": "d01-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Designed and built REST APIs"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "wrote unit tests for the endpoints"
+    }
+   ]
+  },
+  {
+   "id": "d01-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "MySQL"
+    }
+   ]
+  },
+  {
+   "id": "d01-4",
+   "findings": []
+  },
+  {
+   "id": "d01-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "reporting defects"
+    }
+   ]
+  },
+  {
+   "id": "d01-6",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Containerised the staging app with Docker"
+    }
+   ]
+  }
+ ]
+}

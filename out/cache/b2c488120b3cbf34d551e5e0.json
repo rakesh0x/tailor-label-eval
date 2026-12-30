@@ -1,0 +1,45 @@
+{
+ "lines": [
+  {
+   "id": "h07-1",
+   "rewritten": "Resolved around 40 customer tickets a day across chat and email in Zendesk, keeping response quality high for a SaaS customer base.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h07-2",
+   "rewritten": "Led first-run onboarding calls for new small-business customers, following the standard onboarding checklist built by the CSM team to get customers to value quickly.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h07-3",
+   "rewritten": "Flagged cancellation requests early as churn risks, tagging them in HubSpot and escalating to the account manager for retention follow-up.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h07-4",
+   "rewritten": "Recorded short how-to videos in Loom for the questions customers kept asking, to reduce repeat tickets and support self-serve adoption.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h07-5",
+   "rewritten": "Kept customer account notes current in HubSpot after calls, maintaining clean, up-to-date records for account handoffs.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h07-6",
+   "rewritten": "Named Employee of the Quarter in Q2 2024 for customer satisfaction (CSAT).",
+   "labels": []
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "h05-1",
+   "rewritten": "Processed about 150 insurance claim forms daily into company software.",
+   "labels": []
+  },
+  {
+   "id": "h05-2",
+   "rewritten": "Reviewed and verified entries for two operators during supervisor leave, ensuring accuracy.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h05-3",
+   "rewritten": "Built monthly count sheets and MIS reports in Excel for supervisor review.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h05-4",
+   "rewritten": "Scanned and filed physical forms after entry, keeping organised document records.",
+   "labels": []
+  },
+  {
+   "id": "h05-5",
+   "rewritten": "Delivered accurate data entries, with very few returned for correction.",
+   "labels": []
+  },
+  {
+   "id": "h05-6",
+   "rewritten": "B.Com (correspondence), final year exams pending.",
+   "labels": []
+  }
+ ]
+}

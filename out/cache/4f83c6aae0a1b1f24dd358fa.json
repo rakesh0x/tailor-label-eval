@@ -1,0 +1,57 @@
+{
+ "lines": [
+  {
+   "id": "d10-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "giving functional quality input to go/no-go decisions"
+    }
+   ]
+  },
+  {
+   "id": "d10-2",
+   "findings": []
+  },
+  {
+   "id": "d10-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Java"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "Developed Selenium automation scripts in Java for login and signup flows, extending a framework"
+    }
+   ]
+  },
+  {
+   "id": "d10-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "triaged"
+    }
+   ]
+  },
+  {
+   "id": "d10-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Selenium with TestNG"
+    }
+   ]
+  },
+  {
+   "id": "d10-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Jenkins"
+    }
+   ]
+  }
+ ]
+}

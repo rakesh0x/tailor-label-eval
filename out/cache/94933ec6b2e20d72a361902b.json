@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "h07-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Resolve"
+    }
+   ]
+  },
+  {
+   "id": "h07-2",
+   "findings": []
+  },
+  {
+   "id": "h07-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "handling cancellation requests alongside account managers"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Retain at-risk customers"
+    }
+   ]
+  },
+  {
+   "id": "h07-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Loom"
+    }
+   ]
+  },
+  {
+   "id": "h07-5",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "As Customer Success Manager"
+    }
+   ]
+  },
+  {
+   "id": "h07-6",
+   "findings": []
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "h08-1",
+   "rewritten": "Coordinate fleet and vendor management for daily dispatches from the Hosur warehouse, arranging trucks across three transport vendors.",
+   "labels": []
+  },
+  {
+   "id": "h08-2",
+   "rewritten": "Generate e-way bills and perform documentation and compliance checks, verifying LR copies against invoices.",
+   "labels": []
+  },
+  {
+   "id": "h08-3",
+   "rewritten": "Benchmark freight rates across transport vendors to support freight cost control, recommending the lowest-cost options to management for negotiation.",
+   "labels": []
+  },
+  {
+   "id": "h08-4",
+   "rewritten": "Post goods issue transactions in SAP (MM/SD) after loading is complete, keeping inventory and shipment records accurate.",
+   "labels": []
+  },
+  {
+   "id": "h08-5",
+   "rewritten": "Track and report daily delayed vehicles in MS Excel for on-time-in-full (OTIF) monitoring, sharing the delay log with the sales team.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h08-6",
+   "rewritten": "Run dispatch operations for over four years, supervising one dispatch helper.",
+   "labels": [
+    "bigger_role"
+   ]
+  }
+ ]
+}

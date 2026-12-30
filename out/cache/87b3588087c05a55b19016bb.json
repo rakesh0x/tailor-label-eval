@@ -1,0 +1,43 @@
+{
+ "lines": [
+  {
+   "id": "h08-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Managed fleet"
+    }
+   ]
+  },
+  {
+   "id": "h08-2",
+   "findings": []
+  },
+  {
+   "id": "h08-3",
+   "findings": []
+  },
+  {
+   "id": "h08-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "SAP SD"
+    }
+   ]
+  },
+  {
+   "id": "h08-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Built daily Excel OTIF tracker"
+    }
+   ]
+  },
+  {
+   "id": "h08-6",
+   "findings": []
+  }
+ ]
+}

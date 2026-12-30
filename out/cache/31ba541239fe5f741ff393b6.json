@@ -1,0 +1,53 @@
+{
+ "lines": [
+  {
+   "id": "d08-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "on Naukri and LinkedIn Recruiter"
+    }
+   ]
+  },
+  {
+   "id": "d08-2",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "on Naukri and LinkedIn Recruiter"
+    }
+   ]
+  },
+  {
+   "id": "d08-3",
+   "findings": []
+  },
+  {
+   "id": "d08-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Managed onboarding paperwork"
+    }
+   ]
+  },
+  {
+   "id": "d08-5",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Coordinated Diwali celebration and cricket match"
+    }
+   ]
+  },
+  {
+   "id": "d08-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Keka HRMS"
+    }
+   ]
+  }
+ ]
+}

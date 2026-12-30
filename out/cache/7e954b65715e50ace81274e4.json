@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "h03-1",
+   "rewritten": "Drove data collection, labelling and augmentation for a four-person leaf-disease computer vision model.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h03-2",
+   "rewritten": "Trained and evaluated a ResNet18 in PyTorch on 5,200 images; 0.91 test accuracy.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h03-3",
+   "rewritten": "Cleaned and preprocessed customer churn data with pandas; benchmarked logistic regression and random forest models using scikit-learn.",
+   "labels": [
+    "new_tool",
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h03-4",
+   "rewritten": "Communicated churn analysis findings to my manager and team; summarised results from model comparison.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h03-5",
+   "rewritten": "Deployed the trained model as a FastAPI endpoint for photo upload and prediction demos.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h03-6",
+   "rewritten": "Built an OpenCV computer vision pipeline reading number plates from parking-lot video in daylight.",
+   "labels": [
+    "bigger_role"
+   ]
+  }
+ ]
+}

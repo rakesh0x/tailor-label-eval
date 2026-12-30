@@ -1,0 +1,57 @@
+{
+ "lines": [
+  {
+   "id": "d02-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Built and maintained"
+    }
+   ]
+  },
+  {
+   "id": "d02-2",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Python (pandas)"
+    }
+   ]
+  },
+  {
+   "id": "d02-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "SQL queries"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "presented the findings back to them"
+    }
+   ]
+  },
+  {
+   "id": "d02-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "translating the data into insights for senior leadership"
+    }
+   ]
+  },
+  {
+   "id": "d02-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Onboarded and mentored two new joiners on the team's reporting structure"
+    }
+   ]
+  },
+  {
+   "id": "d02-6",
+   "findings": []
+  }
+ ]
+}

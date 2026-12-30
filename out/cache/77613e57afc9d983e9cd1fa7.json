@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "h10-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Administered medications and IV fluids per physician orders across a 30-bed medical ward"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "ensuring medication safety"
+    }
+   ]
+  },
+  {
+   "id": "h10-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "ventilated patient positioning"
+    }
+   ]
+  },
+  {
+   "id": "h10-3",
+   "findings": []
+  },
+  {
+   "id": "h10-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "reinforcing medication safety"
+    }
+   ]
+  },
+  {
+   "id": "h10-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "building BLS and resuscitation skills"
+    }
+   ]
+  },
+  {
+   "id": "h10-6",
+   "findings": []
+  }
+ ]
+}

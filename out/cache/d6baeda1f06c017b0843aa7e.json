@@ -1,0 +1,52 @@
+{
+ "lines": [
+  {
+   "id": "h03-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Owned"
+    }
+   ]
+  },
+  {
+   "id": "h03-2",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in PyTorch"
+    }
+   ]
+  },
+  {
+   "id": "h03-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "with pandas and SQL ... with scikit-learn"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "using held-out evaluation metrics"
+    }
+   ]
+  },
+  {
+   "id": "h03-4",
+   "findings": []
+  },
+  {
+   "id": "h03-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "FastAPI"
+    }
+   ]
+  },
+  {
+   "id": "h03-6",
+   "findings": []
+  }
+ ]
+}

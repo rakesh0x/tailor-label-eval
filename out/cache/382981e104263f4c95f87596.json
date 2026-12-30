@@ -1,0 +1,42 @@
+{
+ "lines": [
+  {
+   "id": "h03-1",
+   "rewritten": "Owned image data collection, labelling and augmentation for a four-person computer vision team building a leaf disease classifier, including cleaning and validating labelled images before model training.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h03-2",
+   "rewritten": "Trained and evaluated a ResNet18 image classifier in PyTorch on 5,200 labelled images, reaching 0.91 accuracy on the held-out test split.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h03-3",
+   "rewritten": "Cleaned and preprocessed customer churn data with pandas, then trained and compared logistic regression and random forest models with scikit-learn.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h03-4",
+   "rewritten": "Presented the churn findings to my manager at the end of the internship.",
+   "labels": []
+  },
+  {
+   "id": "h03-5",
+   "rewritten": "Deployed the trained model behind a web API endpoint built with FastAPI, accepting photo uploads and returning predictions for a live demo.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h03-6",
+   "rewritten": "Built an OpenCV computer vision script that reads number plates from parking-lot video; performance is reasonable in daylight, with low-light conditions as the known limitation.",
+   "labels": []
+  }
+ ]
+}

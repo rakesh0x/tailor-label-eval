@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "d03-1",
+   "rewritten": "Handle around 70 inbound voice calls a day on late and missing e-commerce orders, resolving order status and delivery issues to first contact.",
+   "labels": []
+  },
+  {
+   "id": "d03-2",
+   "rewritten": "Escalate complex and high-priority customer cases to the Team Lead with detailed case notes, so they can be resolved within SLA.",
+   "labels": []
+  },
+  {
+   "id": "d03-3",
+   "rewritten": "Coach new agents by sitting in on their live calls and giving feedback on call handling and escalation.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d03-4",
+   "rewritten": "Achieved a CSAT score of 4.6 out of 5 for the last quarter across voice and chat interactions.",
+   "labels": []
+  },
+  {
+   "id": "d03-5",
+   "rewritten": "Respond to customer emails and chats and log every interaction as a ticket in Zendesk, keeping records accurate and up to date.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d03-6",
+   "rewritten": "Support customers in Hindi, Kannada and English across voice and chat, including night-shift rotations twice a month.",
+   "labels": []
+  }
+ ]
+}

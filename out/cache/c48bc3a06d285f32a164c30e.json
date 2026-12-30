@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "h09-1",
+   "findings": []
+  },
+  {
+   "id": "h09-2",
+   "findings": []
+  },
+  {
+   "id": "h09-3",
+   "findings": []
+  },
+  {
+   "id": "h09-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Redesigned the college library website's user experience"
+    }
+   ]
+  },
+  {
+   "id": "h09-5",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Managed developer handoff"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "reviewing the built screens for design QA"
+    }
+   ]
+  },
+  {
+   "id": "h09-6",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "Certified UX Designer"
+    }
+   ]
+  }
+ ]
+}

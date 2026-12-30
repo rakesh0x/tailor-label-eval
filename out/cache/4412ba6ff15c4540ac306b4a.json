@@ -1,0 +1,56 @@
+{
+ "lines": [
+  {
+   "id": "h04-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "tracked them through to closure, providing quality input to release sign-off"
+    }
+   ]
+  },
+  {
+   "id": "h04-2",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Java and TestNG"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "maintained"
+    }
+   ]
+  },
+  {
+   "id": "h04-3",
+   "findings": []
+  },
+  {
+   "id": "h04-4",
+   "findings": []
+  },
+  {
+   "id": "h04-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Selenium regression run; in JIRA"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "logging defects"
+    }
+   ]
+  },
+  {
+   "id": "h04-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "running SQL queries against MySQL"
+    }
+   ]
+  }
+ ]
+}

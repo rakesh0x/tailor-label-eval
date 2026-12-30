@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "h04-1",
+   "findings": []
+  },
+  {
+   "id": "h04-2",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "TestNG"
+    }
+   ]
+  },
+  {
+   "id": "h04-3",
+   "findings": []
+  },
+  {
+   "id": "h04-4",
+   "findings": []
+  },
+  {
+   "id": "h04-5",
+   "findings": []
+  },
+  {
+   "id": "h04-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "with SQL queries in MySQL"
+    }
+   ]
+  }
+ ]
+}

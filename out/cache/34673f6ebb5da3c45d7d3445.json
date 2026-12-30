@@ -1,0 +1,43 @@
+{
+ "lines": [
+  {
+   "id": "h06-1",
+   "rewritten": "Revised bracket 3D CAD models and GD&T drawings in SolidWorks per customer change requests.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h06-2",
+   "rewritten": "Captured and tracked DFMEA action points for the new mounting bracket design.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h06-3",
+   "rewritten": "Diagnosed weld porosity root cause as damp filler wire; introduced dry storage, cutting rejects 7% to 2%.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h06-4",
+   "rewritten": "Performed FEA stress analysis on college Baja buggy chassis.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h06-5",
+   "rewritten": "Led five-person chassis subteam for Baja buggy in second project year.",
+   "labels": []
+  },
+  {
+   "id": "h06-6",
+   "rewritten": "Supported design manager on bracket and small stamped part development for auto components.",
+   "labels": []
+  }
+ ]
+}

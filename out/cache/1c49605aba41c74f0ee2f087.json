@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "d07-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "on the GST portal"
+    }
+   ]
+  },
+  {
+   "id": "d07-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "as part of month-end closing"
+    }
+   ]
+  },
+  {
+   "id": "d07-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Tally Prime"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "keeping the books current for month-end closing"
+    }
+   ]
+  },
+  {
+   "id": "d07-4",
+   "findings": []
+  },
+  {
+   "id": "d07-5",
+   "findings": []
+  },
+  {
+   "id": "d07-6",
+   "findings": []
+  }
+ ]
+}

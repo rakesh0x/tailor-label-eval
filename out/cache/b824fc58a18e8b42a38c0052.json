@@ -1,0 +1,56 @@
+{
+ "lines": [
+  {
+   "id": "d09-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "CBSE-aligned ... planning each unit to the curriculum"
+    }
+   ]
+  },
+  {
+   "id": "d09-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Plan and deliver daily ... lessons ... adjusting pacing to keep the whole class on track"
+    }
+   ]
+  },
+  {
+   "id": "d09-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Google Classroom"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "so students and parents can access tasks and due dates online"
+    }
+   ]
+  },
+  {
+   "id": "d09-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Lead monthly parent-teacher meetings (PTMs)"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "agreeing next steps with parents"
+    }
+   ]
+  },
+  {
+   "id": "d09-5",
+   "findings": []
+  },
+  {
+   "id": "d09-6",
+   "findings": []
+  }
+ ]
+}

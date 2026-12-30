@@ -1,0 +1,21 @@
+{
+ "lines": [
+  {
+   "id": "x1-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Moved order events"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "Kafka"
+    }
+   ]
+  },
+  {
+   "id": "x1-2",
+   "findings": []
+  }
+ ]
+}

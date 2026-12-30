@@ -1,0 +1,43 @@
+{
+ "lines": [
+  {
+   "id": "h10-1",
+   "findings": []
+  },
+  {
+   "id": "h10-2",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "care of ventilated patients"
+    }
+   ]
+  },
+  {
+   "id": "h10-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "electronic medical record (EMR)"
+    }
+   ]
+  },
+  {
+   "id": "h10-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "possible side effects"
+    }
+   ]
+  },
+  {
+   "id": "h10-5",
+   "findings": []
+  },
+  {
+   "id": "h10-6",
+   "findings": []
+  }
+ ]
+}

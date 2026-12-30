@@ -1,0 +1,45 @@
+{
+ "lines": [
+  {
+   "id": "h08-1",
+   "rewritten": "Coordinated fleet and vendor management by arranging trucks from three transport vendors for daily dispatches from the Hosur warehouse.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h08-2",
+   "rewritten": "Raised e-way bills and reconciled LR copies against invoices to ensure documentation and compliance accuracy.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h08-3",
+   "rewritten": "Benchmarked freight rates across transport vendors to support cost control, and presented the comparison to my manager, who led the negotiation.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h08-4",
+   "rewritten": "Posted goods issue in SAP MM/SD after loading was complete, keeping shipment records current to support OTIF tracking.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h08-5",
+   "rewritten": "Prepared and sent a daily Excel report of delayed vehicles to the sales team to track on-time, in-full (OTIF) delivery performance.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h08-6",
+   "rewritten": "Over four years in the Logistics Coordinator role, ran day-to-day dispatch operations with one helper.",
+   "labels": []
+  }
+ ]
+}

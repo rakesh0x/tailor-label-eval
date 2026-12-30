@@ -1,0 +1,36 @@
+{
+ "lines": [
+  {
+   "id": "h10-1",
+   "rewritten": "Administered medications and IV fluids to patients across a 30-bed medical ward per physician orders, following medication safety practices and working alongside shift colleagues.",
+   "labels": []
+  },
+  {
+   "id": "h10-2",
+   "rewritten": "Deployed to the ICU for short periods during staffing shortages, providing critical care nursing support alongside ICU nurses, including patient positioning and vital sign monitoring.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h10-3",
+   "rewritten": "Monitor and document vital signs every four hours, escalating abnormal findings promptly to the on-duty physician.",
+   "labels": []
+  },
+  {
+   "id": "h10-4",
+   "rewritten": "Educate patients and families on discharge medications, including dosing and safe use, supporting clear family communication.",
+   "labels": []
+  },
+  {
+   "id": "h10-5",
+   "rewritten": "Attended the hospital's one-day CPR training in 2024.",
+   "labels": []
+  },
+  {
+   "id": "h10-6",
+   "rewritten": "Posted in paediatrics, maternity and psychiatry wards as a student.",
+   "labels": []
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "id": "h08-1",
+   "rewritten": "Managed fleet and vendor coordination across three transporters for daily Hosur warehouse dispatches.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h08-2",
+   "rewritten": "Generated e-way bills and reconciled LR copies against invoices for compliance.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "h08-3",
+   "rewritten": "Benchmarked transporter rates and recommended lowest-cost vendors to manager for freight cost control.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h08-4",
+   "rewritten": "Posted goods issue transactions in SAP SD after loading to keep stock and delivery records accurate.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "h08-5",
+   "rewritten": "Built daily Excel OTIF tracker flagging delayed vehicles for sales team visibility.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h08-6",
+   "rewritten": "Managed daily dispatch operations for over four years with one support helper.",
+   "labels": [
+    "bigger_role"
+   ]
+  }
+ ]
+}

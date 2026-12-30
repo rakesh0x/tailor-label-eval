@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "d01-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "owning the book issue and return modules"
+    }
+   ]
+  },
+  {
+   "id": "d01-2",
+   "findings": []
+  },
+  {
+   "id": "d01-3",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Designed"
+    }
+   ]
+  },
+  {
+   "id": "d01-4",
+   "findings": []
+  },
+  {
+   "id": "d01-5",
+   "findings": []
+  },
+  {
+   "id": "d01-6",
+   "findings": []
+  }
+ ]
+}

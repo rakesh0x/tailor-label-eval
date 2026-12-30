@@ -1,0 +1,51 @@
+{
+ "lines": [
+  {
+   "id": "h08-1",
+   "findings": []
+  },
+  {
+   "id": "h08-2",
+   "findings": []
+  },
+  {
+   "id": "h08-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Negotiated freight rates with transport vendors"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Negotiated freight rates"
+    }
+   ]
+  },
+  {
+   "id": "h08-4",
+   "findings": []
+  },
+  {
+   "id": "h08-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "track OTIF performance"
+    }
+   ]
+  },
+  {
+   "id": "h08-6",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "5+ years of logistics experience"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "managing the dispatch team"
+    }
+   ]
+  }
+ ]
+}

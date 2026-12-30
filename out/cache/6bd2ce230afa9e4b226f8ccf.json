@@ -1,0 +1,45 @@
+{
+ "lines": [
+  {
+   "id": "h10-1",
+   "rewritten": "Administered medications and IV fluids per physician orders across a 30-bed medical ward, ensuring medication safety.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h10-2",
+   "rewritten": "Supported ICU nursing team during temporary placements, assisting with ventilated patient positioning and vital sign monitoring.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h10-3",
+   "rewritten": "Monitored vital signs every four hours and escalated abnormal findings to the duty physician.",
+   "labels": []
+  },
+  {
+   "id": "h10-4",
+   "rewritten": "Educated patients and families on discharge medications, reinforcing medication safety and family communication.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h10-5",
+   "rewritten": "Completed hospital's one-day CPR training in 2024, building BLS and resuscitation skills.",
+   "labels": [
+    "bigger_role",
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h10-6",
+   "rewritten": "Posted in paediatrics, maternity and psychiatry wards as a student.",
+   "labels": []
+  }
+ ]
+}

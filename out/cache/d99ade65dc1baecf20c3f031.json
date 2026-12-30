@@ -1,0 +1,56 @@
+{
+ "lines": [
+  {
+   "id": "h06-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "and 3D CAD models"
+    }
+   ]
+  },
+  {
+   "id": "h06-2",
+   "findings": []
+  },
+  {
+   "id": "h06-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Led root cause analysis"
+    }
+   ]
+  },
+  {
+   "id": "h06-4",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in ANSYS"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "FEA stress check ... to verify structural load cases"
+    }
+   ]
+  },
+  {
+   "id": "h06-5",
+   "findings": []
+  },
+  {
+   "id": "h06-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "SolidWorks"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "including SolidWorks 3D CAD models and drawings"
+    }
+   ]
+  }
+ ]
+}

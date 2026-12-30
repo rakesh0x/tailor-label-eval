@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "d05-1",
+   "findings": []
+  },
+  {
+   "id": "d05-2",
+   "findings": []
+  },
+  {
+   "id": "d05-3",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Led weekly cycle counts"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "reconciling stock variances against system records"
+    }
+   ]
+  },
+  {
+   "id": "d05-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "and implemented"
+    }
+   ]
+  },
+  {
+   "id": "d05-5",
+   "findings": []
+  },
+  {
+   "id": "d05-6",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Enforced dock safety compliance"
+    }
+   ]
+  }
+ ]
+}

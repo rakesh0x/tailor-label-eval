@@ -1,0 +1,57 @@
+{
+ "lines": [
+  {
+   "id": "h02-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "TypeScript"
+    }
+   ]
+  },
+  {
+   "id": "h02-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Co-built"
+    }
+   ]
+  },
+  {
+   "id": "h02-3",
+   "findings": []
+  },
+  {
+   "id": "h02-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "following WCAG guidelines"
+    }
+   ]
+  },
+  {
+   "id": "h02-5",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Mentored two new joiners"
+    }
+   ]
+  },
+  {
+   "id": "h02-6",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Jest unit tests for the Redux cart reducer"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "covering core add and remove actions"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "lines": [
+  {
+   "id": "d08-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "across Naukri and LinkedIn Recruiter using Boolean search"
+    }
+   ]
+  },
+  {
+   "id": "d08-2",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Excel"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "Tracked candidate pipeline and interview schedules in Excel, keeping hiring managers updated on status at each stage"
+    }
+   ]
+  },
+  {
+   "id": "d08-3",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "managing each from sourcing through offer"
+    }
+   ]
+  },
+  {
+   "id": "d08-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Handled onboarding for new joiners"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "and checking joining documents"
+    }
+   ]
+  },
+  {
+   "id": "d08-5",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Organised employee engagement activities"
+    }
+   ]
+  },
+  {
+   "id": "d08-6",
+   "findings": []
+  }
+ ]
+}

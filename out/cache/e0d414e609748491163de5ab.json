@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "id": "d08-1",
+   "rewritten": "Sourced candidates for IT and non-IT roles on Naukri and LinkedIn Recruiter using Boolean search, screened them by phone and arranged interviews as part of end-to-end recruitment.",
+   "labels": [
+    "new_tool"
+   ]
+  },
+  {
+   "id": "d08-2",
+   "rewritten": "Maintained candidate pipeline trackers in Excel for IT and non-IT requisitions, tracking screening status and interview schedules.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d08-3",
+   "rewritten": "Closed 12 requisitions across IT and non-IT roles in the last six months through end-to-end recruitment.",
+   "labels": []
+  },
+  {
+   "id": "d08-4",
+   "rewritten": "Handled day-one onboarding for new joiners, collecting joining documents and maintaining onboarding records.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "d08-5",
+   "rewritten": "Organised employee engagement activities for staff, including the Diwali celebration and a staff cricket match.",
+   "labels": [
+    "bigger_role"
+   ]
+  },
+  {
+   "id": "d08-6",
+   "rewritten": "Maintained attendance and leave records in Keka and Excel as payroll inputs for the payroll team.",
+   "labels": [
+    "new_tool"
+   ]
+  }
+ ]
+}

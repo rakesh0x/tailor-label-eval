@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "id": "h06-1",
+   "rewritten": "Updated bracket drawings and 3D CAD models in SolidWorks to incorporate customer engineering change requests, with GD&T callouts applied to the drawings.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h06-2",
+   "rewritten": "Contributed to DFMEA reviews for a new mounting bracket, recording potential failure modes and agreeing action items with the team.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h06-3",
+   "rewritten": "Led root cause analysis on weld porosity rejections, traced them to damp filler wire, and introduced a dry storage cabinet with the supplier, cutting rejections from 7% to 2%.",
+   "labels": [
+    "bigger_role",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h06-4",
+   "rewritten": "Ran FEA stress analysis on the Baja buggy chassis in ANSYS to verify structural load cases and design margins.",
+   "labels": [
+    "new_tool",
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h06-5",
+   "rewritten": "Led a five-person chassis subteam as subteam head in the second year of the Baja project, coordinating design reviews and deliverables.",
+   "labels": [
+    "new_duty"
+   ]
+  },
+  {
+   "id": "h06-6",
+   "rewritten": "Trainee under the design manager on brackets and small stamped parts, supporting 3D CAD design and drawing updates for production.",
+   "labels": [
+    "new_duty"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "id": "h01-1",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Extracted the refunds module"
+    }
+   ]
+  },
+  {
+   "id": "h01-2",
+   "findings": []
+  },
+  {
+   "id": "h01-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "Redis"
+    }
+   ]
+  },
+  {
+   "id": "h01-4",
+   "findings": []
+  },
+  {
+   "id": "h01-5",
+   "findings": []
+  },
+  {
+   "id": "h01-6",
+   "findings": []
+  }
+ ]
+}

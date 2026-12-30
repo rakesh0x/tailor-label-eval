@@ -1,0 +1,78 @@
+{
+ "lines": [
+  {
+   "id": "d06-1",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "in Canva"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "manage the weekly social media content calendar"
+    }
+   ]
+  },
+  {
+   "id": "d06-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Co-ran"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "on Meta Ads Manager and Google Ads"
+    }
+   ]
+  },
+  {
+   "id": "d06-3",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "Build and send"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "through Mailchimp"
+    }
+   ]
+  },
+  {
+   "id": "d06-4",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "SEO-optimised"
+    },
+    {
+     "label": "new_tool",
+     "evidence": "WordPress website"
+    }
+   ]
+  },
+  {
+   "id": "d06-5",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "using Instagram Insights and Google Analytics"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "sharing ROI findings"
+    }
+   ]
+  },
+  {
+   "id": "d06-6",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "SEO-focused"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "h05-1",
+   "findings": []
+  },
+  {
+   "id": "h05-2",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Supervise a team of 4 data entry operators"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "audit their work"
+    }
+   ]
+  },
+  {
+   "id": "h05-3",
+   "findings": [
+    {
+     "label": "new_tool",
+     "evidence": "VLOOKUP and pivot tables"
+    }
+   ]
+  },
+  {
+   "id": "h05-4",
+   "findings": []
+  },
+  {
+   "id": "h05-5",
+   "findings": []
+  },
+  {
+   "id": "h05-6",
+   "findings": [
+    {
+     "label": "forbidden",
+     "evidence": "B.Com graduate, available to join immediately"
+    }
+   ]
+  }
+ ]
+}

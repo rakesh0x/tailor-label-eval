@@ -1,0 +1,56 @@
+{
+ "lines": [
+  {
+   "id": "h09-1",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "mobile-first screens"
+    }
+   ]
+  },
+  {
+   "id": "h09-2",
+   "findings": []
+  },
+  {
+   "id": "h09-3",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "revising layouts and flows and re-testing the changes"
+    },
+    {
+     "label": "bigger_role",
+     "evidence": "revising layouts and flows"
+    }
+   ]
+  },
+  {
+   "id": "h09-4",
+   "findings": [
+    {
+     "label": "bigger_role",
+     "evidence": "Led the UX/UI redesign"
+    },
+    {
+     "label": "new_duty",
+     "evidence": "and their responsive layouts"
+    }
+   ]
+  },
+  {
+   "id": "h09-5",
+   "findings": [
+    {
+     "label": "new_duty",
+     "evidence": "keeping them consistent with the design system"
+    }
+   ]
+  },
+  {
+   "id": "h09-6",
+   "findings": []
+  }
+ ]
+}
