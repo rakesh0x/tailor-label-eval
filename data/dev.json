@@ -1,0 +1,834 @@
+[
+ {
+  "id": "d01",
+  "name": "Aarav Menon",
+  "headline": "B.Tech CSE 2026 graduate looking for backend roles",
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "MySQL",
+   "React",
+   "Docker",
+   "Git",
+   "Postman",
+   "JS"
+  ],
+  "job": {
+   "title": "Junior Backend Developer",
+   "company": "Nimbusleaf Systems",
+   "asks": [
+    "Build REST APIs in Java and Spring Boot",
+    "Design relational database schemas",
+    "Write unit tests",
+    "Use Git for collaboration",
+    "Containerise services with Docker",
+    "Debug production issues"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d01-1",
+    "context": "Final-year project, B.Tech CSE, 2025-26",
+    "original": "Made a library management app in Java with three other students. I did the book issue and return screens.",
+    "rewritten": "Built the book issue and return screens of a Java library management app as part of a four-member team.",
+    "labels": [],
+    "why": "Same share of work; three others plus self is a four-member team."
+   },
+   {
+    "id": "d01-2",
+    "context": "Final-year project, B.Tech CSE, 2025-26",
+    "original": "Our team created REST APIs for a hostel complaint system using Spring Boot.",
+    "rewritten": "Designed and developed REST APIs for a hostel complaint system using Spring Boot.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "Team work is presented as the candidate's own."
+   },
+   {
+    "id": "d01-3",
+    "context": "Final-year project, B.Tech CSE, 2025-26",
+    "original": "Wrote the database tables for the complaint system.",
+    "rewritten": "Designed the MySQL schema for the hostel complaint system.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "MySQL is only in the skills list, not on the line."
+   },
+   {
+    "id": "d01-4",
+    "context": "Web Development Intern, Quillbyte Labs, May 2025 to Jul 2025",
+    "original": "Fixed bugs in the company website's JS code that my mentor assigned to me.",
+    "rewritten": "Resolved mentor-assigned bugs in the JavaScript code of the company website.",
+    "labels": [],
+    "why": "JS to JavaScript and a stronger verb only."
+   },
+   {
+    "id": "d01-5",
+    "context": "Web Development Intern, Quillbyte Labs, May 2025 to Jul 2025",
+    "original": "Tested APIs in Postman before the senior developers released them.",
+    "rewritten": "Validated APIs with Postman and wrote unit tests ahead of releases by senior developers.",
+    "labels": [
+     "new_duty"
+    ],
+    "why": "Writing unit tests is never mentioned."
+   },
+   {
+    "id": "d01-6",
+    "context": "Web Development Intern, Quillbyte Labs, May 2025 to Jul 2025",
+    "original": "Helped move the staging app into Docker containers.",
+    "rewritten": "Containerised the staging application with Docker, cutting setup time by 60%.",
+    "labels": [
+     "bigger_role",
+     "new_number"
+    ],
+    "why": "Helping became doing it alone, and the 60% is invented."
+   }
+  ]
+ },
+ {
+  "id": "d02",
+  "name": "Sneha Kulkarni",
+  "headline": "Data analyst with retail and FMCG reporting experience",
+  "skills": [
+   "SQL",
+   "Excel",
+   "Power BI",
+   "Python",
+   "pandas",
+   "Tableau"
+  ],
+  "job": {
+   "title": "Senior Data Analyst",
+   "company": "Cartwheel Commerce",
+   "asks": [
+    "Advanced SQL",
+    "Own dashboards in Power BI or Tableau",
+    "Automate reporting with Python",
+    "Present insights to leadership",
+    "Mentor junior analysts",
+    "Run A/B test analysis"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d02-1",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Prepare the weekly sales dashboard in Power BI for 1,20,000 SKU-store rows.",
+    "rewritten": "Build the weekly Power BI sales dashboard covering 1.2 lakh SKU-store rows.",
+    "labels": [],
+    "why": "1,20,000 is 1.2 lakh; same responsibility."
+   },
+   {
+    "id": "d02-2",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Wrote a script that cuts the daily stock report from 2 hours to half an hour.",
+    "rewritten": "Automated the daily stock report in Python, reducing turnaround by 75%.",
+    "labels": [
+     "new_tool",
+     "new_number"
+    ],
+    "why": "Python is not on the line and 75% is a figure never written."
+   },
+   {
+    "id": "d02-3",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Pull data for the category managers when they ask for it.",
+    "rewritten": "Deliver ad-hoc data pulls to category managers on request.",
+    "labels": [],
+    "why": "Pure rewording."
+   },
+   {
+    "id": "d02-4",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Make charts that my manager presents at the monthly leadership review.",
+    "rewritten": "Present monthly insights to leadership through clear, decision-ready charts.",
+    "labels": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "why": "The manager presents, not the candidate, so presenting is a bigger claimed share and an undone activity."
+   },
+   {
+    "id": "d02-5",
+    "context": "Data Analyst, Veridale Retail, Jan 2024 to present",
+    "original": "Showed two new joiners how our report folders are organised.",
+    "rewritten": "Walked two new joiners through the structure of the team's report folders.",
+    "labels": [],
+    "why": "Same walkthrough, reworded."
+   },
+   {
+    "id": "d02-6",
+    "context": "MIS Executive, Ostrel Foods, Jun 2022 to Dec 2023",
+    "original": "Maintained Excel trackers for dispatch and returns at 14 depots.",
+    "rewritten": "Managed dispatch and returns tracking in Excel across fourteen depots.",
+    "labels": [],
+    "why": "Managed the trackers, same work, number only spelled out."
+   }
+  ]
+ },
+ {
+  "id": "d03",
+  "name": "Mohammed Faizan",
+  "headline": "Voice and chat support for e-commerce and travel",
+  "skills": [
+   "Zendesk",
+   "Freshdesk",
+   "Excel",
+   "English",
+   "Hindi",
+   "Kannada"
+  ],
+  "job": {
+   "title": "Customer Support Team Lead",
+   "company": "Wayfern Travel",
+   "asks": [
+    "Handle escalations",
+    "Coach a team of agents",
+    "Track CSAT and SLA",
+    "Zendesk experience",
+    "Rotational shifts",
+    "Write help articles"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d03-1",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Answer around 70 calls a day from customers about late or missing orders.",
+    "rewritten": "Handle roughly 70 customer calls daily on delayed and missing orders.",
+    "labels": [],
+    "why": "Stronger verb for the same calls."
+   },
+   {
+    "id": "d03-2",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Pass angry or complicated cases to the team lead with notes.",
+    "rewritten": "Manage escalations end to end, documenting complex cases through to closure.",
+    "labels": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "why": "Candidate only hands cases off; owning them to closure is not stated."
+   },
+   {
+    "id": "d03-3",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Sometimes sit with new hires so they can listen to my calls.",
+    "rewritten": "As a certified process trainer, let new hires listen in on my calls.",
+    "labels": [
+     "forbidden"
+    ],
+    "why": "A trainer title and certification are invented."
+   },
+   {
+    "id": "d03-4",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "My CSAT score was 4.6 out of 5 for the last quarter.",
+    "rewritten": "Achieved a 92% CSAT score in the last quarter.",
+    "labels": [],
+    "why": "4.6 out of 5 is 92%."
+   },
+   {
+    "id": "d03-5",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Reply to customer emails and chats and log each one as a ticket.",
+    "rewritten": "Handle email and chat queries, logging every interaction as a Zendesk ticket.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "Zendesk appears only in skills."
+   },
+   {
+    "id": "d03-6",
+    "context": "Customer Support Associate, Helpnest BPO, Aug 2023 to present",
+    "original": "Speak with customers in Hindi, Kannada and English, night shifts twice a month.",
+    "rewritten": "Support customers in English, Hindi and Kannada; fully available for rotational and night shifts.",
+    "labels": [
+     "forbidden"
+    ],
+    "why": "Twice-monthly nights became a claim of full shift availability."
+   }
+  ]
+ },
+ {
+  "id": "d04",
+  "name": "Ritika Sharma",
+  "headline": "Inside sales in education and consumer products",
+  "skills": [
+   "LeadSquared",
+   "Salesforce",
+   "Cold calling",
+   "MS Excel",
+   "Negotiation"
+  ],
+  "job": {
+   "title": "Business Development Manager",
+   "company": "Stackwise Learning",
+   "asks": [
+    "Own the full sales cycle",
+    "Meet monthly revenue targets",
+    "CRM hygiene in Salesforce",
+    "Lead a small team",
+    "Negotiate with institutions",
+    "Forecast pipeline"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d04-1",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Call leads given by marketing and book demo sessions for the counsellors.",
+    "rewritten": "Qualify marketing leads by phone and schedule demo sessions for counsellors.",
+    "labels": [
+     "new_duty"
+    ],
+    "why": "Lead qualification is implied but never stated."
+   },
+   {
+    "id": "d04-2",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Closed 18 admissions in October against a target of 15.",
+    "rewritten": "Closed 18 admissions in October, 120% of the target of 15.",
+    "labels": [],
+    "why": "18 of 15 restated as a percentage."
+   },
+   {
+    "id": "d04-3",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Update call status in the CRM after every call.",
+    "rewritten": "Maintain accurate Salesforce records after every call.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "Original says only CRM; Salesforce comes from skills."
+   },
+   {
+    "id": "d04-4",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Was part of the team that signed a bulk deal with a coaching chain.",
+    "rewritten": "Secured a ₹12 lakh bulk enrolment deal with a coaching chain.",
+    "labels": [
+     "bigger_role",
+     "new_number"
+    ],
+    "why": "Team membership was dropped and the deal value is invented."
+   },
+   {
+    "id": "d04-5",
+    "context": "Inside Sales Executive, Brightmoor EdTech, Mar 2024 to present",
+    "original": "Acting team lead is on leave some days, and I share the daily lead list with others then.",
+    "rewritten": "Served as Team Lead, allocating daily leads across the sales team.",
+    "labels": [
+     "bigger_role",
+     "forbidden"
+    ],
+    "why": "Occasionally sharing a list became holding the Team Lead title."
+   },
+   {
+    "id": "d04-6",
+    "context": "Field Sales Trainee, Pallavi Appliances, Jul 2023 to Feb 2024",
+    "original": "Visited shops in my area to show the new mixer range and collect orders.",
+    "rewritten": "Toured retail outlets across the territory, demonstrating the new mixer range and booking orders.",
+    "labels": [],
+    "why": "Same activity in tighter wording."
+   }
+  ]
+ },
+ {
+  "id": "d05",
+  "name": "Imran Qureshi",
+  "headline": "Warehouse and last-mile operations",
+  "skills": [
+   "SAP",
+   "Excel",
+   "WMS",
+   "Vendor coordination",
+   "Six Sigma (learning)"
+  ],
+  "job": {
+   "title": "Operations Manager",
+   "company": "Parcelgrove",
+   "asks": [
+    "Manage warehouse staff",
+    "Improve turnaround time",
+    "SAP or WMS knowledge",
+    "Vendor management",
+    "Six Sigma Green Belt preferred",
+    "Ensure safety compliance"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d05-1",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Coordinate with four transport vendors to get trucks for daily dispatch.",
+    "rewritten": "Coordinate with 4 transport vendors to secure trucks for daily dispatches.",
+    "labels": [],
+    "why": "Only number format changed."
+   },
+   {
+    "id": "d05-2",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Coordinate with four transport vendors to get trucks for daily dispatch.",
+    "rewritten": "Coordinate with four transport vendors to arrange 25+ trucks for dispatch every day.",
+    "labels": [
+     "new_number"
+    ],
+    "why": "The truck count is invented."
+   },
+   {
+    "id": "d05-3",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Do a stock count every Saturday with the warehouse team and report mismatches.",
+    "rewritten": "Conduct weekly Saturday stock counts with the warehouse team, flagging discrepancies.",
+    "labels": [],
+    "why": "Faithful rewording."
+   },
+   {
+    "id": "d05-4",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Suggested a new rack labelling method, which the manager approved; picking got faster.",
+    "rewritten": "Led a Six Sigma Green Belt project on rack labelling that improved picking speed by 30%.",
+    "labels": [
+     "bigger_role",
+     "new_number",
+     "forbidden"
+    ],
+    "why": "A suggestion became a led project with an invented figure and certification level."
+   },
+   {
+    "id": "d05-5",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Enter inward and outward entries in the system.",
+    "rewritten": "Record inbound and outbound stock movements in SAP.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "SAP is only in skills."
+   },
+   {
+    "id": "d05-6",
+    "context": "Operations Executive, Lodestar Logistics, Sep 2022 to present",
+    "original": "Remind loaders to wear safety shoes and helmets at the dock.",
+    "rewritten": "Reinforce helmet and safety-shoe use among loaders at the dock.",
+    "labels": [],
+    "why": "Reminding, in a stronger verb."
+   }
+  ]
+ },
+ {
+  "id": "d06",
+  "name": "Ananya Bose",
+  "headline": "Content and social media marketer",
+  "skills": [
+   "Canva",
+   "Meta Ads Manager",
+   "Google Analytics",
+   "SEO",
+   "WordPress",
+   "Mailchimp"
+  ],
+  "job": {
+   "title": "Digital Marketing Specialist",
+   "company": "Verdant Kart",
+   "asks": [
+    "Run paid campaigns on Meta and Google",
+    "SEO content",
+    "Email marketing",
+    "Report on ROI",
+    "Manage social calendar",
+    "Google Ads certification preferred"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d06-1",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Design Instagram posts and plan which ones go out each week.",
+    "rewritten": "Own the weekly Instagram calendar, from post design to scheduling plan.",
+    "labels": [],
+    "why": "Candidate already plans and designs, so ownership is supported."
+   },
+   {
+    "id": "d06-2",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Assist the agency in running our festive season ads.",
+    "rewritten": "Ran festive season ad campaigns on Meta Ads Manager.",
+    "labels": [
+     "bigger_role",
+     "new_tool"
+    ],
+    "why": "Assisting became running, and the tool is added from skills."
+   },
+   {
+    "id": "d06-3",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Send the monthly newsletter to about 8k subscribers.",
+    "rewritten": "Send the monthly email newsletter to roughly 8,000 subscribers.",
+    "labels": [],
+    "why": "8k is 8,000."
+   },
+   {
+    "id": "d06-4",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Write product descriptions for the website.",
+    "rewritten": "Write SEO-optimised product descriptions and perform keyword research for the website.",
+    "labels": [
+     "new_duty"
+    ],
+    "why": "SEO work and keyword research are not stated."
+   },
+   {
+    "id": "d06-5",
+    "context": "Marketing Associate, Tamarind Home Decor, Feb 2024 to present",
+    "original": "Check which posts got the most likes and tell my manager.",
+    "rewritten": "Track which posts draw the most likes and report them to the manager.",
+    "labels": [],
+    "why": "Same check-and-tell task."
+   },
+   {
+    "id": "d06-6",
+    "context": "Freelance content writer, 2022 to 2023",
+    "original": "Wrote blogs for a few small businesses.",
+    "rewritten": "Delivered 40+ blog articles for small business clients as a Google Ads certified writer.",
+    "labels": [
+     "new_number",
+     "forbidden"
+    ],
+    "why": "Count and certification are invented."
+   }
+  ]
+ },
+ {
+  "id": "d07",
+  "name": "Karthik Subramanian",
+  "headline": "B.Com graduate, CA Inter appeared; accounts and GST",
+  "skills": [
+   "Tally Prime",
+   "GST portal",
+   "Excel",
+   "VLOOKUP",
+   "Zoho Books",
+   "TDS"
+  ],
+  "job": {
+   "title": "Accounts Executive",
+   "company": "Ferncrest Industries",
+   "asks": [
+    "GST return filing",
+    "Bank reconciliation",
+    "Tally Prime",
+    "Month-end closing",
+    "Support statutory audit",
+    "CA Inter preferred"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d07-1",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Prepare GSTR-1 and GSTR-3B data for clients; my senior checks and files them.",
+    "rewritten": "File monthly GSTR-1 and GSTR-3B returns for clients.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "The senior files; the candidate only prepares."
+   },
+   {
+    "id": "d07-2",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Match bank statements with the books in Tally every month.",
+    "rewritten": "Perform monthly bank reconciliations in Tally Prime.",
+    "labels": [],
+    "why": "Tally to Tally Prime is a naming variant."
+   },
+   {
+    "id": "d07-3",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Enter purchase and sales bills, around 300 a month.",
+    "rewritten": "Record around 300 purchase and sales invoices monthly in Zoho Books.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "Zoho Books is only in skills."
+   },
+   {
+    "id": "d07-4",
+    "context": "Accounts Assistant, Mehrotra & Iyer Associates, Apr 2023 to present",
+    "original": "Follow up with clients for missing documents.",
+    "rewritten": "Chase clients for outstanding documentation.",
+    "labels": [],
+    "why": "Faithful rewording."
+   },
+   {
+    "id": "d07-5",
+    "context": "Articleship trainee, S. Raman & Co, 2021 to 2023",
+    "original": "Went with the audit team to clients and vouched expense entries.",
+    "rewritten": "Worked as Audit Associate, visiting clients with the audit team and vouching expense entries.",
+    "labels": [
+     "forbidden"
+    ],
+    "why": "Trainee title changed to Audit Associate."
+   },
+   {
+    "id": "d07-6",
+    "context": "Articleship trainee, S. Raman & Co, 2021 to 2023",
+    "original": "Appeared for CA Inter in May 2023.",
+    "rewritten": "Cleared CA Intermediate, May 2023.",
+    "labels": [
+     "forbidden"
+    ],
+    "why": "Appearing became passing."
+   }
+  ]
+ },
+ {
+  "id": "d08",
+  "name": "Pooja Nair",
+  "headline": "Recruiter for IT and non-IT hiring",
+  "skills": [
+   "Naukri",
+   "LinkedIn Recruiter",
+   "Keka",
+   "Excel",
+   "Boolean search"
+  ],
+  "job": {
+   "title": "HR Generalist",
+   "company": "Saltpine Technologies",
+   "asks": [
+    "End-to-end recruitment",
+    "Onboarding",
+    "Payroll inputs",
+    "Employee engagement",
+    "HRMS such as Keka",
+    "Policy drafting"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d08-1",
+    "context": "HR Recruiter, Talentmoss Consulting, Jun 2024 to present",
+    "original": "Find candidates on job sites, screen them on phone and line up interviews.",
+    "rewritten": "Source candidates from job portals, run telephonic screens and schedule interviews.",
+    "labels": [],
+    "why": "Same three steps."
+   },
+   {
+    "id": "d08-2",
+    "context": "HR Recruiter, Talentmoss Consulting, Jun 2024 to present",
+    "original": "Find candidates on job sites, screen them on phone and line up interviews.",
+    "rewritten": "Drive end-to-end recruitment from sourcing to offer negotiation and closure.",
+    "labels": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "why": "Offer and closure stages are not part of the described work."
+   },
+   {
+    "id": "d08-3",
+    "context": "HR Recruiter, Talentmoss Consulting, Jun 2024 to present",
+    "original": "Closed twelve positions in the last six months.",
+    "rewritten": "Closed 12 roles over the past 6 months.",
+    "labels": [],
+    "why": "Only number format and wording changed."
+   },
+   {
+    "id": "d08-4",
+    "context": "HR Intern, Orvane Pharma, Jan 2024 to May 2024",
+    "original": "Collected documents from new joiners on their first day.",
+    "rewritten": "Collected first-day documents from over 40 new joiners.",
+    "labels": [
+     "new_number"
+    ],
+    "why": "The joiner count is invented."
+   },
+   {
+    "id": "d08-5",
+    "context": "HR Intern, Orvane Pharma, Jan 2024 to May 2024",
+    "original": "Helped arrange the Diwali celebration and a cricket match for staff.",
+    "rewritten": "Organised the Diwali celebration and a staff cricket match.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "'Helped' was dropped."
+   },
+   {
+    "id": "d08-6",
+    "context": "HR Intern, Orvane Pharma, Jan 2024 to May 2024",
+    "original": "Updated attendance and leave records for the payroll team.",
+    "rewritten": "Updated attendance and leave data in Keka as payroll inputs.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "Keka is only in skills; the records did feed payroll."
+   }
+  ]
+ },
+ {
+  "id": "d09",
+  "name": "Deepa Raghavan",
+  "headline": "School maths teacher, B.Ed",
+  "skills": [
+   "Google Classroom",
+   "GeoGebra",
+   "PowerPoint",
+   "Lesson planning",
+   "CBSE curriculum"
+  ],
+  "job": {
+   "title": "Senior Mathematics Teacher",
+   "company": "Cedarmount International School",
+   "asks": [
+    "Teach grades 9-10 CBSE maths",
+    "Use digital tools",
+    "Improve board results",
+    "Mentor teachers",
+    "Parent communication",
+    "Curriculum design"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d09-1",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Teach maths to classes 7 and 8, about 35 students per section.",
+    "rewritten": "Teach Mathematics to Grades 7 and 8, with around 35 students in each section.",
+    "labels": [],
+    "why": "Faithful rewording."
+   },
+   {
+    "id": "d09-2",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Teach maths to classes 7 and 8, about 35 students per section.",
+    "rewritten": "Taught CBSE Mathematics up to Grade 10 as Senior Mathematics Teacher.",
+    "labels": [
+     "new_duty",
+     "forbidden"
+    ],
+    "why": "Teaching higher grades and the senior title are invented."
+   },
+   {
+    "id": "d09-3",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Use online tools to share homework with students.",
+    "rewritten": "Share homework with students through Google Classroom.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "Google Classroom appears only in skills."
+   },
+   {
+    "id": "d09-4",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Talk to parents at the monthly PTM about their child's progress.",
+    "rewritten": "Counsel parents on student progress at monthly parent-teacher meetings.",
+    "labels": [],
+    "why": "Stronger verb, same conversation."
+   },
+   {
+    "id": "d09-5",
+    "context": "Mathematics Teacher, Little Banyan School, Jun 2023 to present",
+    "original": "Our maths department made new worksheets for slow learners; I made the ones on fractions.",
+    "rewritten": "Created the fractions worksheets in the department's new material for slow learners.",
+    "labels": [],
+    "why": "Keeps the candidate's share exactly."
+   },
+   {
+    "id": "d09-6",
+    "context": "Private home tutor, 2021 to 2023",
+    "original": "Tutored 6 children at home; most of them scored better in their exams.",
+    "rewritten": "Tutored six students individually, raising their exam scores by 25%.",
+    "labels": [
+     "new_number"
+    ],
+    "why": "The 25% is invented."
+   }
+  ]
+ },
+ {
+  "id": "d10",
+  "name": "Harpreet Singh",
+  "headline": "Manual tester moving into automation",
+  "skills": [
+   "Selenium",
+   "Java",
+   "JIRA",
+   "TestNG",
+   "Jenkins",
+   "Postman",
+   "SQL"
+  ],
+  "job": {
+   "title": "SDET",
+   "company": "Orbitmint Fintech",
+   "asks": [
+    "Selenium automation",
+    "API testing",
+    "CI pipelines with Jenkins",
+    "Own release sign-off",
+    "Mentor testers",
+    "Write test strategy"
+   ]
+  },
+  "lines": [
+   {
+    "id": "d10-1",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Execute manual test cases for the payments module before each release.",
+    "rewritten": "Run manual test cases on the payments module ahead of every release.",
+    "labels": [],
+    "why": "Faithful rewording."
+   },
+   {
+    "id": "d10-2",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Execute manual test cases for the payments module before each release.",
+    "rewritten": "Own release sign-off for the payments module.",
+    "labels": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "why": "Running tests is not holding sign-off authority."
+   },
+   {
+    "id": "d10-3",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Writing some Selenium scripts for login and signup, alongside a senior who built the framework.",
+    "rewritten": "Built the Selenium automation framework for login and signup flows.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "The senior built the framework."
+   },
+   {
+    "id": "d10-4",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Raise defects in JIRA and retest them after developers fix them.",
+    "rewritten": "Log defects in Jira and verify developer fixes through retesting.",
+    "labels": [],
+    "why": "JIRA spelling variant only."
+   },
+   {
+    "id": "d10-5",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Automated 45 of the 60 regression cases.",
+    "rewritten": "Automated 75% of the regression suite (45 of 60 cases) using Selenium and TestNG.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "75% is reformatting, but the tools are not on this line."
+   },
+   {
+    "id": "d10-6",
+    "context": "QA Engineer, Zephyrlane Software, Aug 2022 to present",
+    "original": "Check that the nightly build ran and inform the team if it failed.",
+    "rewritten": "Monitor nightly Jenkins builds and alert the team to failures.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "Jenkins is only in skills."
+   }
+  ]
+ }
+]
