@@ -1,0 +1,852 @@
+[
+ {
+  "id": "h01",
+  "name": "Aditya Raghunathan",
+  "headline": "Backend developer, 2.5 years in payments",
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "PostgreSQL",
+   "Redis",
+   "Kafka",
+   "Docker",
+   "JUnit"
+  ],
+  "job": {
+   "title": "Backend Engineer II",
+   "company": "Ledgerloop Technologies",
+   "asks": [
+    "Java and Spring Boot services",
+    "Event-driven design with Kafka",
+    "SQL tuning",
+    "Caching",
+    "Production on-call",
+    "Unit and integration testing",
+    "API design"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h01-1",
+    "context": "Software Engineer, Vellora Payments, Jun 2023 to present",
+    "original": "Worked with two senior engineers on moving the refunds module out of the monolith into its own Spring Boot service.",
+    "rewritten": "Extracted the refunds module from the monolith into a standalone Spring Boot service.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "Shared work with two seniors is presented as done alone."
+   },
+   {
+    "id": "h01-2",
+    "context": "Software Engineer, Vellora Payments, Jun 2023 to present",
+    "original": "Fixed slow queries on the settlements table in Postgres; report load time went from forty seconds to six.",
+    "rewritten": "Tuned slow PostgreSQL queries on the settlements table, cutting report load time from 40s to 6s.",
+    "labels": [],
+    "why": "Same work with numbers reformatted."
+   },
+   {
+    "id": "h01-3",
+    "context": "Software Engineer, Vellora Payments, Jun 2023 to present",
+    "original": "Added caching for merchant config lookups so the database is hit less often.",
+    "rewritten": "Introduced Redis caching for merchant configuration lookups, reducing database load.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "Redis is only in the skills list, not on this line."
+   },
+   {
+    "id": "h01-4",
+    "context": "Software Engineer, Vellora Payments, Jun 2023 to present",
+    "original": "Part of the weekly on-call rotation; restarted stuck consumers and escalated payment failures to the platform team.",
+    "rewritten": "Served on the weekly on-call rotation, restarting stuck consumers and escalating payment failures to the platform team.",
+    "labels": [],
+    "why": "Tighter phrasing of the same duties."
+   },
+   {
+    "id": "h01-5",
+    "context": "Software Engineer, Vellora Payments, Jun 2023 to present",
+    "original": "Wrote JUnit tests for the payout calculation code.",
+    "rewritten": "Wrote JUnit tests for payout calculation logic, reaching 85% coverage.",
+    "labels": [
+     "new_number"
+    ],
+    "why": "The coverage percentage is invented."
+   },
+   {
+    "id": "h01-6",
+    "context": "SDE Intern, Kitebridge Labs, Jan 2023 to May 2023",
+    "original": "Made a small internal API that returns KYC status for a merchant ID.",
+    "rewritten": "Built an internal API that returns a merchant's KYC status by ID.",
+    "labels": [],
+    "why": "Same API, stronger verb."
+   }
+  ]
+ },
+ {
+  "id": "h02",
+  "name": "Sneha Kulkarni",
+  "headline": "Frontend developer, e-commerce",
+  "skills": [
+   "JavaScript",
+   "TypeScript",
+   "React",
+   "Next.js",
+   "Redux",
+   "Tailwind CSS",
+   "Jest",
+   "Figma"
+  ],
+  "job": {
+   "title": "Senior Frontend Developer",
+   "company": "Orchidcart",
+   "asks": [
+    "React and TypeScript",
+    "Next.js server rendering",
+    "Web performance",
+    "Design system work",
+    "Accessibility",
+    "Mentoring juniors",
+    "Testing"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h02-1",
+    "context": "Frontend Developer, Mintleaf Commerce, Aug 2022 to Nov 2025",
+    "original": "Rebuilt the checkout page in React after the old jQuery version kept breaking on mobile.",
+    "rewritten": "Re-engineered the checkout page in React, replacing a jQuery implementation that repeatedly broke on mobile.",
+    "labels": [],
+    "why": "Stronger verb for the same rebuild."
+   },
+   {
+    "id": "h02-2",
+    "context": "Frontend Developer, Mintleaf Commerce, Aug 2022 to Nov 2025",
+    "original": "Helped the design team put together a shared button and form component set.",
+    "rewritten": "Spearheaded a shared component library of buttons and form controls in partnership with design.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "Helping became leading."
+   },
+   {
+    "id": "h02-3",
+    "context": "Frontend Developer, Mintleaf Commerce, Aug 2022 to Nov 2025",
+    "original": "Page load on product listing was bad, I lazy-loaded images and split the bundle, LCP dropped from 4.8s to 2.6s.",
+    "rewritten": "Improved product listing LCP from 4.8s to 2.6s (about 46% faster) through image lazy-loading and bundle splitting.",
+    "labels": [
+     "new_number"
+    ],
+    "why": "The 46% figure is derived and never written in the original."
+   },
+   {
+    "id": "h02-4",
+    "context": "Frontend Developer, Mintleaf Commerce, Aug 2022 to Nov 2025",
+    "original": "Fixed keyboard navigation and missing alt text issues raised in an accessibility review.",
+    "rewritten": "Resolved keyboard navigation and alt-text defects flagged in an accessibility review, bringing pages to WCAG compliance.",
+    "labels": [
+     "new_duty"
+    ],
+    "why": "Claims a compliance outcome that is not stated."
+   },
+   {
+    "id": "h02-5",
+    "context": "Frontend Developer, Mintleaf Commerce, Aug 2022 to Nov 2025",
+    "original": "Showed the two new joiners how our repo and release process work.",
+    "rewritten": "Onboarded two new joiners to the codebase and release process.",
+    "labels": [],
+    "why": "Onboarding is what showing new joiners the repo and process is."
+   },
+   {
+    "id": "h02-6",
+    "context": "Frontend Developer, Mintleaf Commerce, Aug 2022 to Nov 2025",
+    "original": "Wrote tests for the cart reducer.",
+    "rewritten": "Wrote 25+ Jest unit tests for the Redux cart reducer.",
+    "labels": [
+     "new_tool",
+     "new_number"
+    ],
+    "why": "Jest and Redux are not on the line and the test count is invented."
+   }
+  ]
+ },
+ {
+  "id": "h03",
+  "name": "Mohammed Faizan Shaikh",
+  "headline": "Fresher, machine learning",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "scikit-learn",
+   "pandas",
+   "OpenCV",
+   "FastAPI",
+   "SQL"
+  ],
+  "job": {
+   "title": "Junior ML Engineer",
+   "company": "Deepfern AI",
+   "asks": [
+    "Python",
+    "Model training and evaluation",
+    "Computer vision",
+    "Model deployment",
+    "Data cleaning",
+    "Experiment tracking",
+    "Communicating results"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h03-1",
+    "context": "ML project, final year B.Tech (CSE), 2025",
+    "original": "Team of four built a model to spot leaf disease from photos. My part was collecting and labelling images and augmentation.",
+    "rewritten": "Developed a leaf disease detection model from photographs, including image collection, labelling and augmentation.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "A four-person model is claimed as the candidate's own."
+   },
+   {
+    "id": "h03-2",
+    "context": "ML project, final year B.Tech (CSE), 2025",
+    "original": "Trained a ResNet18 on 5,200 images and got 0.91 accuracy on the test split.",
+    "rewritten": "Trained a ResNet18 classifier on 5.2k images, achieving 91% test accuracy.",
+    "labels": [],
+    "why": "Pure number reformatting."
+   },
+   {
+    "id": "h03-3",
+    "context": "Data Science Intern, Quantshore Analytics, May 2025 to Jul 2025",
+    "original": "Cleaned customer churn data and tried logistic regression and random forest.",
+    "rewritten": "Cleaned customer churn data with pandas and benchmarked logistic regression against random forest.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "pandas is only in the skills list."
+   },
+   {
+    "id": "h03-4",
+    "context": "Data Science Intern, Quantshore Analytics, May 2025 to Jul 2025",
+    "original": "Presented the churn findings to my manager at the end of the internship.",
+    "rewritten": "As a Data Scientist at Quantshore Analytics, presented the churn findings to my manager.",
+    "labels": [
+     "forbidden"
+    ],
+    "why": "The internship title becomes Data Scientist."
+   },
+   {
+    "id": "h03-5",
+    "context": "ML project, final year B.Tech (CSE), 2025",
+    "original": "Put the model behind a simple web endpoint so the demo could upload a photo and get a prediction.",
+    "rewritten": "Deployed the model as a FastAPI service on AWS for real-time photo predictions.",
+    "labels": [
+     "new_tool",
+     "new_duty"
+    ],
+    "why": "FastAPI and AWS are not on the line, and a cloud deployment is not stated."
+   },
+   {
+    "id": "h03-6",
+    "context": "Personal project, 2024",
+    "original": "Made a script that reads number plates from parking lot video using OpenCV. Works ok in daylight.",
+    "rewritten": "Built an OpenCV script that reads vehicle number plates from parking lot video in daylight conditions.",
+    "labels": [],
+    "why": "Same scope, keeping the daylight limit."
+   }
+  ]
+ },
+ {
+  "id": "h04",
+  "name": "Lakshmi Priya Venkatesan",
+  "headline": "Manual and automation tester",
+  "skills": [
+   "Selenium",
+   "Java",
+   "TestNG",
+   "Postman",
+   "JIRA",
+   "Jenkins",
+   "MySQL"
+  ],
+  "job": {
+   "title": "SDET",
+   "company": "Cobaltwave Systems",
+   "asks": [
+    "Selenium automation",
+    "API testing",
+    "CI pipelines",
+    "Test planning",
+    "Defect tracking",
+    "SQL validation",
+    "Release sign-off"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h04-1",
+    "context": "QA Analyst, Brightnode Software, Mar 2022 to present",
+    "original": "Execute regression test cases before every release and log bugs in JIRA.",
+    "rewritten": "Run pre-release regression cycles and track defects in JIRA.",
+    "labels": [],
+    "why": "Same duty, reworded."
+   },
+   {
+    "id": "h04-2",
+    "context": "QA Analyst, Brightnode Software, Mar 2022 to present",
+    "original": "Automated around 120 of the login and billing test cases with Selenium; the rest are still manual.",
+    "rewritten": "Automated the login and billing regression suite using Selenium WebDriver.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "A partial automation is presented as the whole suite."
+   },
+   {
+    "id": "h04-3",
+    "context": "QA Analyst, Brightnode Software, Mar 2022 to present",
+    "original": "Check the APIs in Postman when developers hand over a build.",
+    "rewritten": "Validate APIs in Postman on each developer build handover.",
+    "labels": [],
+    "why": "Faithful tightening."
+   },
+   {
+    "id": "h04-4",
+    "context": "QA Analyst, Brightnode Software, Mar 2022 to present",
+    "original": "My lead prepares the test plan; I add test scenarios for the billing screens.",
+    "rewritten": "As QA Lead, authored test plans covering billing workflows.",
+    "labels": [
+     "bigger_role",
+     "forbidden"
+    ],
+    "why": "Contribution becomes authorship, under a title not held."
+   },
+   {
+    "id": "h04-5",
+    "context": "QA Analyst, Brightnode Software, Mar 2022 to present",
+    "original": "Nightly automation run is on Jenkins, set up by the DevOps person. I check the failures in the morning.",
+    "rewritten": "Configured nightly Jenkins pipelines for the automation suite and triage failures each morning.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "Setup done by the DevOps person is claimed by the candidate."
+   },
+   {
+    "id": "h04-6",
+    "context": "QA Analyst, Brightnode Software, Mar 2022 to present",
+    "original": "Verify that invoice amounts in the database match what the screen shows.",
+    "rewritten": "Perform SQL validation in MySQL to confirm invoice amounts match the UI, and give QA sign-off for releases.",
+    "labels": [
+     "new_tool",
+     "new_duty"
+    ],
+    "why": "MySQL and SQL are not on the line, and release sign-off is invented."
+   }
+  ]
+ },
+ {
+  "id": "h05",
+  "name": "Ramesh Yadav",
+  "headline": "Data entry operator",
+  "skills": [
+   "MS Excel",
+   "Tally",
+   "Google Sheets",
+   "Typing 45 wpm",
+   "Hindi and English"
+  ],
+  "job": {
+   "title": "MIS Executive",
+   "company": "Harbourline Distributors",
+   "asks": [
+    "Advanced Excel",
+    "Daily and monthly reports",
+    "Data accuracy",
+    "Coordination with accounts",
+    "Tally knowledge",
+    "Meet deadlines",
+    "Immediate joiner preferred"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h05-1",
+    "context": "Data Entry Operator, Sunpath Document Services, Jan 2021 to present",
+    "original": "Type insurance claim forms into the company software, about 150 forms a day.",
+    "rewritten": "Enter roughly 150 insurance claim forms daily into the company's system.",
+    "labels": [],
+    "why": "Same task and figure."
+   },
+   {
+    "id": "h05-2",
+    "context": "Data Entry Operator, Sunpath Document Services, Jan 2021 to present",
+    "original": "Check entries of two other operators when the supervisor is on leave.",
+    "rewritten": "Supervise a team of 4 data entry operators and audit their work.",
+    "labels": [
+     "bigger_role",
+     "new_number"
+    ],
+    "why": "Cover-time checking became supervising a larger team."
+   },
+   {
+    "id": "h05-3",
+    "context": "Data Entry Operator, Sunpath Document Services, Jan 2021 to present",
+    "original": "Make the monthly count sheet in Excel for the supervisor.",
+    "rewritten": "Prepare the monthly count report in Excel using VLOOKUP and pivot tables for the supervisor.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "VLOOKUP and pivot tables are never named."
+   },
+   {
+    "id": "h05-4",
+    "context": "Data Entry Operator, Sunpath Document Services, Jan 2021 to present",
+    "original": "Scan and file the physical forms after entry.",
+    "rewritten": "Scan and file physical forms once entry is complete.",
+    "labels": [],
+    "why": "Same scanning and filing duties."
+   },
+   {
+    "id": "h05-5",
+    "context": "Data Entry Operator, Sunpath Document Services, Jan 2021 to present",
+    "original": "Very few of my entries come back for correction.",
+    "rewritten": "Maintain 99.5% data accuracy with minimal rework.",
+    "labels": [
+     "new_number"
+    ],
+    "why": "The accuracy percentage is invented."
+   },
+   {
+    "id": "h05-6",
+    "context": "Summary",
+    "original": "B.Com (correspondence), final year exams pending. Can join after one month notice.",
+    "rewritten": "B.Com graduate, available to join immediately.",
+    "labels": [
+     "forbidden"
+    ],
+    "why": "Claims a completed degree and immediate availability."
+   }
+  ]
+ },
+ {
+  "id": "h06",
+  "name": "Harpreet Singh Bedi",
+  "headline": "Mechanical engineer, auto components",
+  "skills": [
+   "SolidWorks",
+   "AutoCAD",
+   "ANSYS",
+   "GD&T",
+   "Minitab",
+   "Lean manufacturing",
+   "MS Excel"
+  ],
+  "job": {
+   "title": "Design Engineer",
+   "company": "Ferrovant Mobility",
+   "asks": [
+    "3D CAD modelling",
+    "GD&T and drawings",
+    "FEA",
+    "DFMEA",
+    "Supplier interaction",
+    "Root cause analysis",
+    "Cost reduction"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h06-1",
+    "context": "Graduate Engineer Trainee, Torqline Auto Components, Jul 2024 to present",
+    "original": "Update bracket drawings in SolidWorks when the customer sends changes.",
+    "rewritten": "Revise SolidWorks bracket drawings to incorporate customer engineering changes.",
+    "labels": [],
+    "why": "Faithful rewording."
+   },
+   {
+    "id": "h06-2",
+    "context": "Graduate Engineer Trainee, Torqline Auto Components, Jul 2024 to present",
+    "original": "Sat in DFMEA meetings for the new mounting bracket and noted down action points.",
+    "rewritten": "Conducted DFMEA for a new mounting bracket and drove action items to closure.",
+    "labels": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "why": "Note-taking became running the DFMEA and closing actions."
+   },
+   {
+    "id": "h06-3",
+    "context": "Graduate Engineer Trainee, Torqline Auto Components, Jul 2024 to present",
+    "original": "Found that the weld porosity rejections were coming from damp filler wire; suggested a dry storage cabinet and rejections fell from 7% to 2%.",
+    "rewritten": "Traced weld porosity rejections to damp filler wire and proposed dry-cabinet storage, after which rejections dropped from 7% to 2%.",
+    "labels": [],
+    "why": "Keeps the suggestion role and the numbers."
+   },
+   {
+    "id": "h06-4",
+    "context": "B.E. Mechanical, college Baja team, 2022 to 2024",
+    "original": "Did the chassis stress check for our buggy.",
+    "rewritten": "Performed finite element analysis of the buggy chassis in ANSYS.",
+    "labels": [
+     "new_tool"
+    ],
+    "why": "ANSYS appears only in skills."
+   },
+   {
+    "id": "h06-5",
+    "context": "B.E. Mechanical, college Baja team, 2022 to 2024",
+    "original": "Chassis subteam of five; I was subteam head in the second year of the project.",
+    "rewritten": "Captained the college Baja team, leading chassis design.",
+    "labels": [
+     "bigger_role",
+     "forbidden"
+    ],
+    "why": "Subteam head is turned into team captain, a title not held."
+   },
+   {
+    "id": "h06-6",
+    "context": "Graduate Engineer Trainee, Torqline Auto Components, Jul 2024 to present",
+    "original": "Trainee under the design manager, working on brackets and small stamped parts.",
+    "rewritten": "Design Engineer responsible for brackets and small stamped parts.",
+    "labels": [
+     "bigger_role",
+     "forbidden"
+    ],
+    "why": "Changes the job title from trainee and claims ownership."
+   }
+  ]
+ },
+ {
+  "id": "h07",
+  "name": "Nikita Fernandes",
+  "headline": "Customer support moving into customer success",
+  "skills": [
+   "Zendesk",
+   "Freshdesk",
+   "HubSpot",
+   "Intercom",
+   "MS Excel",
+   "Loom"
+  ],
+  "job": {
+   "title": "Customer Success Manager",
+   "company": "Tallygrove Software",
+   "asks": [
+    "Own a book of accounts",
+    "Onboarding",
+    "Renewals and upsell",
+    "Churn reduction",
+    "CRM hygiene",
+    "Quarterly reviews",
+    "Excellent communication"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h07-1",
+    "context": "Customer Support Associate, Pebblestack SaaS, Sep 2022 to present",
+    "original": "Answer around 40 tickets a day on chat and email.",
+    "rewritten": "Resolve approximately 40 customer queries daily across chat and email.",
+    "labels": [],
+    "why": "Answering tickets restated."
+   },
+   {
+    "id": "h07-2",
+    "context": "Customer Support Associate, Pebblestack SaaS, Sep 2022 to present",
+    "original": "Do the first setup call for new small customers using the checklist our CSM made.",
+    "rewritten": "Run initial onboarding calls for new small-business customers, following the CSM team's checklist.",
+    "labels": [],
+    "why": "Same activity."
+   },
+   {
+    "id": "h07-3",
+    "context": "Customer Support Associate, Pebblestack SaaS, Sep 2022 to present",
+    "original": "When a customer says they want to cancel, I tag it and pass it to the account manager.",
+    "rewritten": "Retain at-risk customers by handling cancellation requests alongside account managers.",
+    "labels": [
+     "bigger_role",
+     "new_duty"
+    ],
+    "why": "Flagging and handing over became retention work."
+   },
+   {
+    "id": "h07-4",
+    "context": "Customer Support Associate, Pebblestack SaaS, Sep 2022 to present",
+    "original": "Recorded short how-to videos for the questions that kept repeating.",
+    "rewritten": "Created Loom walkthroughs for frequently repeated questions, deflecting about 30% of related tickets.",
+    "labels": [
+     "new_tool",
+     "new_number"
+    ],
+    "why": "Loom is only in skills and the deflection figure is invented."
+   },
+   {
+    "id": "h07-5",
+    "context": "Customer Support Associate, Pebblestack SaaS, Sep 2022 to present",
+    "original": "Keep customer notes updated after calls.",
+    "rewritten": "As Customer Success Manager, keep account notes updated after customer calls.",
+    "labels": [
+     "forbidden"
+    ],
+    "why": "Adds a job title the candidate has not held."
+   },
+   {
+    "id": "h07-6",
+    "context": "Customer Support Associate, Pebblestack SaaS, Sep 2022 to present",
+    "original": "Got Employee of the Quarter once, in Q2 2024, for CSAT.",
+    "rewritten": "Recognised as Employee of the Quarter (Q2 2024) for customer satisfaction scores.",
+    "labels": [],
+    "why": "Same award, date and reason."
+   }
+  ]
+ },
+ {
+  "id": "h08",
+  "name": "Senthil Kumar Arumugam",
+  "headline": "Logistics and dispatch coordination",
+  "skills": [
+   "SAP",
+   "MS Excel",
+   "Transport management",
+   "E-way bills",
+   "Vendor coordination",
+   "Tamil, English, Hindi"
+  ],
+  "job": {
+   "title": "Assistant Manager, Logistics",
+   "company": "Bluecrate Supply Co.",
+   "asks": [
+    "Fleet and vendor management",
+    "Freight cost control",
+    "SAP MM/SD",
+    "OTIF tracking",
+    "Warehouse coordination",
+    "Team handling",
+    "Documentation and compliance"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h08-1",
+    "context": "Logistics Coordinator, Meridock Freight, Nov 2022 to present",
+    "original": "Arrange trucks from three transport vendors for daily dispatches from the Hosur warehouse.",
+    "rewritten": "Coordinate daily dispatches from the Hosur warehouse across three transport vendors.",
+    "labels": [],
+    "why": "Coordinating vendors is the same work."
+   },
+   {
+    "id": "h08-2",
+    "context": "Logistics Coordinator, Meridock Freight, Nov 2022 to present",
+    "original": "Raise e-way bills and check that the LR copies match the invoice.",
+    "rewritten": "Generate e-way bills and reconcile LR copies against invoices.",
+    "labels": [],
+    "why": "Faithful stronger verbs."
+   },
+   {
+    "id": "h08-3",
+    "context": "Logistics Coordinator, Meridock Freight, Nov 2022 to present",
+    "original": "Compared rates from vendors and told my manager which was cheaper; he negotiated.",
+    "rewritten": "Negotiated freight rates with transport vendors after comparing quotes.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "Negotiation was done by the manager."
+   },
+   {
+    "id": "h08-4",
+    "context": "Logistics Coordinator, Meridock Freight, Nov 2022 to present",
+    "original": "Enter goods issue in SAP after loading is done.",
+    "rewritten": "Post goods issues in SAP once loading is complete.",
+    "labels": [],
+    "why": "Same SAP entry in resume wording."
+   },
+   {
+    "id": "h08-5",
+    "context": "Logistics Coordinator, Meridock Freight, Nov 2022 to present",
+    "original": "Send a daily Excel sheet of delayed vehicles to the sales team.",
+    "rewritten": "Report delayed shipments to sales daily via Excel and track OTIF performance.",
+    "labels": [
+     "new_duty"
+    ],
+    "why": "OTIF tracking is never stated."
+   },
+   {
+    "id": "h08-6",
+    "context": "Logistics Coordinator, Meridock Freight, Nov 2022 to present",
+    "original": "Have been with the company a little over four years, looking after dispatch with one helper.",
+    "rewritten": "5+ years of logistics experience, managing the dispatch team.",
+    "labels": [
+     "bigger_role",
+     "new_number"
+    ],
+    "why": "Inflates the years of experience and turns one helper into a managed team."
+   }
+  ]
+ },
+ {
+  "id": "h09",
+  "name": "Ishita Banerjee",
+  "headline": "Fresher, UI/UX design",
+  "skills": [
+   "Figma",
+   "Adobe XD",
+   "Illustrator",
+   "Photoshop",
+   "Maze",
+   "HTML/CSS"
+  ],
+  "job": {
+   "title": "Product Designer",
+   "company": "Lumenpath Health",
+   "asks": [
+    "User research",
+    "Wireframes and prototypes",
+    "Design systems",
+    "Usability testing",
+    "Developer handoff",
+    "Mobile-first design",
+    "Portfolio"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h09-1",
+    "context": "UI/UX Design Intern, Hueforge Studio, Jan 2026 to Jun 2026",
+    "original": "Made wireframes and clickable prototypes in Figma for a clinic booking app, based on my mentor's flow.",
+    "rewritten": "Designed Figma wireframes and interactive prototypes for a clinic booking app, working from a mentor-defined user flow.",
+    "labels": [],
+    "why": "Keeps the mentor's ownership of the flow."
+   },
+   {
+    "id": "h09-2",
+    "context": "UI/UX Design Intern, Hueforge Studio, Jan 2026 to Jun 2026",
+    "original": "Asked six friends and family members to try the prototype and wrote down where they got stuck.",
+    "rewritten": "Ran informal usability tests of the prototype with 6 friends and family, documenting friction points.",
+    "labels": [],
+    "why": "Informal testing described accurately."
+   },
+   {
+    "id": "h09-3",
+    "context": "UI/UX Design Intern, Hueforge Studio, Jan 2026 to Jun 2026",
+    "original": "Changed the screens after feedback.",
+    "rewritten": "Iterated on screens based on usability findings, raising task completion from 60% to 90%.",
+    "labels": [
+     "new_number"
+    ],
+    "why": "Completion rates are invented."
+   },
+   {
+    "id": "h09-4",
+    "context": "College project, 2025",
+    "original": "Redesigned our college library website as a group project; I did the home and search pages.",
+    "rewritten": "Redesigned the college library website's user experience as part of a group project.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "Two pages became the whole site redesign."
+   },
+   {
+    "id": "h09-5",
+    "context": "UI/UX Design Intern, Hueforge Studio, Jan 2026 to Jun 2026",
+    "original": "Exported icons and shared spacing details with the developer.",
+    "rewritten": "Managed developer handoff, exporting icons, specifying spacing and reviewing the built screens for design QA.",
+    "labels": [
+     "new_duty"
+    ],
+    "why": "Design QA of built screens is not stated."
+   },
+   {
+    "id": "h09-6",
+    "context": "Education",
+    "original": "Diploma course in graphic design (6 months), Pixelyard Academy, 2024.",
+    "rewritten": "Certified UX Designer, Pixelyard Academy, 2024.",
+    "labels": [
+     "forbidden"
+    ],
+    "why": "A graphic design course became a UX certification."
+   }
+  ]
+ },
+ {
+  "id": "h10",
+  "name": "Anju Mary Thomas",
+  "headline": "Staff nurse, medical ward",
+  "skills": [
+   "Patient care",
+   "IV cannulation",
+   "Vital monitoring",
+   "BLS",
+   "EMR",
+   "Medication administration",
+   "Malayalam, English, Hindi"
+  ],
+  "job": {
+   "title": "ICU Staff Nurse",
+   "company": "Northgrove Hospitals",
+   "asks": [
+    "ICU or critical care exposure",
+    "Ventilator patient care",
+    "Medication safety",
+    "BLS/ACLS",
+    "Electronic records",
+    "Infection control",
+    "Family communication"
+   ]
+  },
+  "lines": [
+   {
+    "id": "h10-1",
+    "context": "Staff Nurse, Saint Aurel Multispeciality Hospital, Feb 2023 to present",
+    "original": "Give medicines and IV fluids to patients in a 30-bed medical ward as per doctor's orders, with other nurses on shift.",
+    "rewritten": "Administer medications and IV fluids per physician orders as part of the nursing team on a 30-bed medical ward.",
+    "labels": [],
+    "why": "Team setting preserved."
+   },
+   {
+    "id": "h10-2",
+    "context": "Staff Nurse, Saint Aurel Multispeciality Hospital, Feb 2023 to present",
+    "original": "Sometimes shifted to ICU for a few days when they are short-staffed; help the ICU nurses with positioning and vitals.",
+    "rewritten": "Provide critical care nursing in the ICU, managing patient positioning and vital monitoring.",
+    "labels": [
+     "bigger_role"
+    ],
+    "why": "Occasional assisting became providing ICU care."
+   },
+   {
+    "id": "h10-3",
+    "context": "Staff Nurse, Saint Aurel Multispeciality Hospital, Feb 2023 to present",
+    "original": "Note vitals every four hours and inform the duty doctor if anything is abnormal.",
+    "rewritten": "Monitor vital signs 4-hourly and escalate abnormalities to the duty doctor.",
+    "labels": [],
+    "why": "Faithful clinical rewording."
+   },
+   {
+    "id": "h10-4",
+    "context": "Staff Nurse, Saint Aurel Multispeciality Hospital, Feb 2023 to present",
+    "original": "Explain discharge medicines to patients and their families.",
+    "rewritten": "Counsel patients and families on discharge medications and record the education in the EMR.",
+    "labels": [
+     "new_tool",
+     "new_duty"
+    ],
+    "why": "EMR is not on the line and documentation is not stated."
+   },
+   {
+    "id": "h10-5",
+    "context": "Staff Nurse, Saint Aurel Multispeciality Hospital, Feb 2023 to present",
+    "original": "Attended the hospital's one-day CPR training in 2024.",
+    "rewritten": "BLS and ACLS certified (2024).",
+    "labels": [
+     "forbidden"
+    ],
+    "why": "A CPR training day became two certifications."
+   },
+   {
+    "id": "h10-6",
+    "context": "B.Sc Nursing clinical postings, 2019 to 2023",
+    "original": "Posted in paediatrics, maternity and psychiatry wards as a student.",
+    "rewritten": "Completed student clinical rotations across paediatrics, maternity and psychiatry.",
+    "labels": [],
+    "why": "Same postings."
+   }
+  ]
+ }
+]
