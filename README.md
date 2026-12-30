@@ -2,6 +2,12 @@
 
 Finds resume rewrites that claim more than the resume does **without telling the user**, and shows whether a prompt change makes that worse.
 
+## Result
+
+One prompt edit, "users say there are too many labels", raised unlabelled stretches from 2 to 30 of 120 lines. On 60 sealed lines the check caught 35 of 36 stretches, with 1 false alarm on 24 faithful lines. Full page: `out/report.html`.
+
+## Use it
+
     npm install && npm run build
     node dist/audit.js data/example.json   # check your own rewrites; exits 1 if any stretch has no label
     node dist/compare.js                   # compare prompts, writes out/report.html
